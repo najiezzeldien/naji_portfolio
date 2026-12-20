@@ -10,3 +10,7 @@ Thumbs.db
 
 # Misc
 *.log
+*.zip
+__pycache__/
+*.pyc
+cv_render.html
