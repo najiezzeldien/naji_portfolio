@@ -101,11 +101,41 @@
     return svg;
   }
 
+  function createWebSvgIcon() {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("stroke", "currentColor");
+    svg.setAttribute("stroke-width", "2");
+    svg.setAttribute("stroke-linecap", "round");
+    svg.setAttribute("stroke-linejoin", "round");
+    svg.setAttribute("aria-hidden", "true");
+    svg.classList.add("icon-svg");
+
+    const circle = document.createElementNS(ns, "circle");
+    circle.setAttribute("cx", "12");
+    circle.setAttribute("cy", "12");
+    circle.setAttribute("r", "10");
+
+    const hLine = document.createElementNS(ns, "line");
+    hLine.setAttribute("x1", "2");
+    hLine.setAttribute("y1", "12");
+    hLine.setAttribute("x2", "22");
+    hLine.setAttribute("y2", "12");
+
+    const meridian = document.createElementNS(ns, "path");
+    meridian.setAttribute("d", "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z");
+
+    svg.append(circle, hLine, meridian);
+    return svg;
+  }
+
   /* ── 1. Bilingual i18n Engine ─────────────────────────────── */
   function updateProjectsCountText() {
     const countEl = document.getElementById("projectsCount");
     if (!countEl) return;
-    const visibleCards = document.querySelectorAll(".project-card:not([hidden])").length;
+    const visibleCards = document.querySelectorAll("#projectsGrid .project-card:not([hidden])").length;
     const dict = translations[currentLang] || translations.en;
     const template = dict["proj.showing"] || "Showing {count} of 10 published applications";
     countEl.textContent = template.replace("{count}", String(visibleCards));
@@ -386,7 +416,7 @@
   function applyProjectFilter(filterValue) {
     currentFilter = filterValue;
     const buttons = document.querySelectorAll(".filter-btn[data-filter]");
-    const cards = document.querySelectorAll(".project-card[data-category]");
+    const cards = document.querySelectorAll("#projectsGrid .project-card[data-category]");
 
     buttons.forEach((btn) => {
       const isSelected = btn.dataset.filter === filterValue;
@@ -544,12 +574,29 @@
         a.append(createSvgIcon(PLAY_PATH), span);
         nodes.push(a);
       }
+      if (data.web) {
+        const a = document.createElement("a");
+        a.href = data.web;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.className = "store-btn";
+        const span = document.createElement("span");
+        span.textContent = dict["store.web"] || "Live Web";
+        a.append(createWebSvgIcon(), span);
+        nodes.push(a);
+      }
       if (data.pos) {
         const badge = document.createElement("span");
         badge.className = "store-badge";
         const span = document.createElement("span");
         span.textContent = dict["store.pos"] || "Sunmi POS Store";
         badge.append(createPosSvgIcon(), span);
+        nodes.push(badge);
+      }
+      if (data.statusKey) {
+        const badge = document.createElement("span");
+        badge.className = "store-badge";
+        badge.textContent = dict[data.statusKey] || data.statusKey;
         nodes.push(badge);
       }
       storesContainer.replaceChildren(...nodes);

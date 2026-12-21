@@ -1106,6 +1106,30 @@
     gap: 1.25rem;
   }
 
+  .projects-subsection {
+    margin-block-start: 3rem;
+    padding-block-start: 2.25rem;
+    border-block-start: 1px solid var(--border-subtle);
+  }
+
+  .projects-subsection-header {
+    display: grid;
+    gap: 0.45rem;
+    max-inline-size: 48rem;
+    margin-block-end: 1.5rem;
+  }
+
+  .projects-subsection-title {
+    font-size: clamp(1.25rem, 1.1rem + 0.65vw, 1.6rem);
+    font-weight: 800;
+    color: var(--text-primary);
+  }
+
+  .projects-subsection-lead {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+  }
+
   .project-card {
     container: project-card / inline-size;
     background-color: var(--bg-surface);

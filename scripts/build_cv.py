@@ -9,7 +9,7 @@ from docx.opc.constants import RELATIONSHIP_TYPE
 from docx.text.run import Run
 
 # ---------------------------------------------------------------------------
-# CV Data
+# CV Data (Single Source of Truth for ATS-Compliant PDF & DOCX)
 # ---------------------------------------------------------------------------
 name = "Naji Ezzeldien"
 title = "Senior Mobile Applications Engineer (Flutter)"
@@ -26,226 +26,392 @@ contact_portfolio_label = "najiezzeldien.github.io/naji_portfolio"
 
 summary_title = "Professional Summary"
 summary_text = (
-    "Senior Mobile Applications Engineer with over 5 years of hands-on experience architecting, "
-    "building, and shipping cross-platform iOS, Android, Web, and POS applications using Flutter and Dart. "
-    "Delivered 10 production applications across the Apple App Store, Google Play, and the Sunmi POS Store, "
-    "surpassing 102,000 cumulative downloads across FinTech, InsurTech, EdTech, and enterprise platforms—while "
-    "leveraging AI-augmented engineering workflows to deliver supporting native OS bridges and REST API backends end-to-end."
+    "Senior Mobile Applications Engineer with 5+ years of hands-on experience architecting, building, and "
+    "shipping cross-platform iOS, Android, Web, and Sunmi POS applications in Flutter and Dart. Shipped 10 "
+    "production applications across the Apple App Store, Google Play, and Sunmi POS Store surpassing 102,000+ "
+    "cumulative downloads across FinTech, InsurTech, EdTech, and enterprise platforms—plus a release-ready "
+    "30-module real estate app (Proplink). Combines deep core Flutter/Dart mastery (Clean Architecture, "
+    "Riverpod 3, Bloc/Cubit, mobile security, payments, and POS hardware) with disciplined AI-augmented "
+    "engineering workflows to architect, test, and deploy supporting native OS bridges and full-stack "
+    "enterprise systems end-to-end."
 )
-
-core_strengths = [
-    "Scalable Flutter Architecture: Feature-first Clean Architecture, SOLID principles, MVVM, and modular multi-flavor apps across iOS, Android, Web, and POS.",
-    "Predictable State Management & DI: Deep hands-on mastery of Riverpod 3, Bloc/Cubit, Provider, GetX, Freezed, fpdart/Dartz, GoRouter, and get_it/Injectable.",
-    "FinTech, POS Hardware & Real-Time Systems: Multi-rail payment gateways, custom dart:ui Canvas thermal receipt printing (Sunmi POS), SignalR, Socket.IO, WebSockets, and Agora.",
-    "Mobile Security & Cloud Persistence: Client-side AES-256-GCM encryption, SSL certificate pinning, Biometrics, Firebase App Check (Play Integrity / App Attest), Firestore, and Drift/SQLite.",
-    "AI Integrations & Augmented Delivery: Integrating Gemini API, Retell AI voice agents, and on-device ML Kit OCR, while leveraging AI-assisted workflows for supporting Swift/Kotlin bridges, Dart FFI, and ASP.NET Core APIs."
-]
 
 skills_title = "Technical Skills"
 skills = [
-    ("Core Mobile & Architecture", "Flutter (iOS, Android, Web), Dart, Clean Architecture, SOLID Principles, MVVM, Design Patterns, Multi-Flavor Builds, RTL/LTR & Umm Al-Qura Localization"),
-    ("State Management, Data & Routing", "Riverpod 3, Bloc / Cubit, Provider, GetX, Freezed, fpdart / Dartz, Dio (Interceptors & OData), GoRouter (Deep Links), Drift / SQLite (sql-wasm), get_it / Injectable"),
-    ("Payments, POS Hardware & Real-Time", "Payment Gateways (Moamalat, Sadad, Tadawul, T-Lync, Adfali, Yusor), Sunmi POS Thermal Printing, SignalR, Socket.IO, WebSockets, Agora Live SDK, Pushy MQTT, Firebase"),
-    ("Mobile Security & AI Integrations", "Client-Side AES-256-GCM E2EE, SSL Pinning, Biometrics (Keychain / EncryptedSharedPreferences), App Check, Google Gemini API, Retell AI Telephony, Google ML Kit OCR, Form.io"),
-    ("Supporting Interop & Backend (AI-Assisted)", "iOS & Android Platform Channels / Autofill Extensions (Swift, Kotlin, Java), Dart FFI Integration, ASP.NET Core Web API & SQL Server Integration, Chrome MV3, Git & CI/CD")
+    (
+        "Core Mobile & Architecture",
+        "Flutter (iOS, Android, Web/Wasm), Dart, Clean Architecture, SOLID Principles, MVVM, Design Patterns, "
+        "Multi-Flavor Builds, RTL/LTR & Umm Al-Qura Localization, Unit & FakeAsync Testing",
+    ),
+    (
+        "State Management, Data & Routing",
+        "Riverpod 3, Bloc / Cubit, Provider, GetX, Freezed, fpdart / Dartz, Dio (Interceptors & OData), "
+        "GoRouter (Deep Links), Drift / SQLite (sql-wasm), get_it / Injectable",
+    ),
+    (
+        "FinTech, POS Hardware & Real-Time",
+        "Payment Gateways (Moamalat, Sadad, Tadawul, T-Lync, Adfali, Yusor, Libyana Pay), Sunmi POS Thermal "
+        "Printing (dart:ui Canvas), SignalR, Socket.IO, WebSockets, Agora Live SDK, Pushy MQTT, Firebase "
+        "(Firestore, Functions, Secret Manager, Hosting, FCM)",
+    ),
+    (
+        "Mobile Security & AI Integrations",
+        "Client-Side AES-256-GCM E2EE, SSL Certificate Pinning, Biometrics (Keychain / "
+        "EncryptedSharedPreferences), Firebase App Check (Play Integrity / App Attest), Google Gemini API, "
+        "Retell AI Voice Agents, Google ML Kit OCR, Form.io",
+    ),
+    (
+        "AI-Augmented Interop & Full-Stack Delivery",
+        "Native iOS & Android Bridges / Geofencing / Autofill Extensions (Swift, Kotlin, Java), Dart FFI, "
+        "ASP.NET Core 10 Clean Architecture & SQL Server / SQLite WAL, Angular 22, Python FastAPI (RAG), "
+        "React / React Native / Tauri, Playwright, Chrome MV3, xUnit, IIS/Plesk & Git CI/CD",
+    ),
 ]
 
 experience_title = "Work Experience"
 jobs = [
     {
-        "role_company": "Senior Flutter Engineer - Management Intelligence Company (MIC) - Riyadh, Saudi Arabia",
-        "date": "December 2025 - Present (On-Site)",
-        "intro": "Management Intelligence Company (MIC) builds enterprise web systems and mobile platforms tailored for the Saudi market.",
-        "responsibilities": "Rejoined Management Intelligence Company (MIC) to lead Flutter mobile architecture (Riverpod 3, Clean Architecture), complex enterprise REST/OData integrations, and AI-augmented end-to-end delivery across supporting native extensions and ASP.NET Core Web API services.",
-        "contributions_header": "Key Contributions at MIC:",
-        "projects": [
+        "role": "Senior Flutter Engineer",
+        "company": "Management Intelligence Company (MIC)",
+        "location": "Riyadh, Saudi Arabia",
+        "date": "October 2025 – Present (On-Site)",
+        "summary": (
+            "Rejoined MIC to lead Flutter mobile architecture (Riverpod 3, Clean Architecture) and complex "
+            "enterprise REST/OData integrations, while directing AI-augmented engineering workflows to deliver "
+            "supporting native OS extensions and full-stack ASP.NET Core / web production systems."
+        ),
+        "sections": [
             {
-                "name": "O-Anywhere App (Enterprise Workflow Platform)",
-                "links": [
-                    ("Apple Store", "https://apps.apple.com/sa/app/o-anywhere/id1599979909?l=ar"),
-                    ("Google Play", "https://play.google.com/store/apps/details?id=com.mic.anyware")
+                "header": "Core Flutter & Mobile Applications (Hands-On Architecture & Delivery):",
+                "projects": [
+                    {
+                        "name": "O-Anywhere App (Enterprise Workflow Platform)",
+                        "links": [
+                            ("Apple Store", "https://apps.apple.com/sa/app/o-anywhere/id1599979909?l=ar"),
+                            ("Google Play", "https://play.google.com/store/apps/details?id=com.mic.anyware"),
+                        ],
+                        "bullets": [
+                            (
+                                "Ground-Up Flutter Rebuild & OData Workflows",
+                                "Rebuilt MIC's legacy multi-tenant mobile client from scratch in Flutter "
+                                "(Riverpod 3, GoRouter, Freezed, Clean Architecture) with custom Dio "
+                                "auth/tenant interceptors, OData filtering, multi-tier HR/finance/Riyadh Foods "
+                                "approvals, biometric login, and supporting ASP.NET C# integrations "
+                                "(Retell AI & LeaseRadar).",
+                            ),
+                            (
+                                "Form.io Engine & Native Background Geofencing",
+                                "Built an embedded Form.io JS WebView engine (dynamic auto-height, offline "
+                                "Arabic font injection, WebView-to-PDF printing) and led a native Android/iOS "
+                                "background attendance geofencing engine (19 Kotlin & 8 Swift modules with "
+                                "cellular-jump filtering, push-wake, and encrypted token storage).",
+                            ),
+                        ],
+                    },
+                    {
+                        "name": "AppKey App (Zero-Knowledge Identity Vault & Smart Autofill)",
+                        "links": [
+                            ("Apple Store", "https://apps.apple.com/us/app/appkey/id6827119695"),
+                            ("Google Play", "https://play.google.com/store/apps/details?id=com.mic.appkey"),
+                        ],
+                        "bullets": [
+                            (
+                                "Flutter E2EE Vault & Gemini Schema Mapping",
+                                "Architected the primary Flutter vault (Riverpod 3, Freezed, fpdart, Clean "
+                                "Architecture) with client-side AES-256-GCM encryption, biometric unlock, "
+                                "FFI secret protection, and Google Gemini API form classification with local "
+                                "secret redaction and deterministic fallbacks.",
+                            ),
+                            (
+                                "AI-Augmented Multi-Surface Autofill Delivery",
+                                "Directed AI-augmented engineering workflows to integrate native iOS "
+                                "Credential Provider (Swift) and Android Autofill/IME keyboard services "
+                                "(Kotlin), paired with ASP.NET Core 10 sync APIs and web/Chrome MV3 companions.",
+                            ),
+                        ],
+                    },
+                    {
+                        "name": "Home Secretary App (AI Voice-Agent & Smart Calling Platform)",
+                        "links": [
+                            ("Apple Store", "https://apps.apple.com/us/app/%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D8%AA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A/id6807824158"),
+                            ("Google Play", "https://play.google.com/store/apps/details?id=com.mic.home_secretary"),
+                        ],
+                        "bullets": [
+                            (
+                                "Arabic Dictation State Machine & SignalR AI Calling",
+                                "Built the Flutter (Riverpod 3, Freezed, fpdart) client featuring an ar-SA "
+                                "streaming dictation engine (watchdog timers, retry recovery, transcript "
+                                "stitching), live SignalR call status tracking, WhatsApp OTP, SSL pinning, "
+                                "and Umm Al-Qura Hijri/Gregorian scheduling—backed by AI-assisted ASP.NET "
+                                "Core services connecting Retell AI phone agents and Gemini NLP.",
+                            ),
+                        ],
+                    },
+                    {
+                        "name": "Munasiq App (Shared Scheduling Platform)",
+                        "links": [
+                            ("Apple Store", "https://apps.apple.com/us/app/%D9%85%D9%86%D8%B3%D9%82/id6758393913"),
+                            ("Google Play", "https://play.google.com/store/apps/details?id=com.mic.sharedCalendar"),
+                        ],
+                        "extra_tag": "Flutter Web (Wasm)",
+                        "bullets": [
+                            (
+                                "Unified Mobile/Web Wasm Sync & Custom Token OTP",
+                                "Shipped across iOS, Android, and Flutter Web (Wasm + content hashing on "
+                                "Firebase Hosting) with Riverpod 3, Cloud Firestore atomic WriteBatches, "
+                                "Drift/SQLite (sql-wasm), Firebase Secret Manager SMS OTP Custom Tokens, "
+                                "/join/:groupId auto-join deep links, 3-source Hijri/Gregorian calendar "
+                                "merge, and FakeAsync verification tests.",
+                            ),
+                        ],
+                    },
+                    {
+                        "name": "Proplink App (Real Estate Marketplace — Pre-Launch / Release-Ready)",
+                        "extra_tag": "iOS & Android",
+                        "bullets": [
+                            (
+                                "30-Module Flutter Marketplace Architecture",
+                                "Engineered a 30-module Flutter real estate client (Riverpod 3, GoRouter, "
+                                "fpdart, Clean Architecture, bilingual EN/AR ARB localization) covering "
+                                "property search/filtering, virtual tours, broker & owner license "
+                                "verification, bookings, messaging, payments, reviews, and native security "
+                                "hardening (completed, pending store publication).",
+                            ),
+                        ],
+                    },
                 ],
-                "bullets": [
-                    ("Ground-Up Flutter Redesign & Multi-Tenant API Layer", "Redesigned and rebuilt MIC's legacy mobile client from scratch using Flutter (Riverpod 3, GoRouter, Freezed) under Feature-First Clean Architecture, integrating with the multi-tenant backend via custom Dio auth/tenant interceptors and OData filtering."),
-                    ("Dynamic Form.io Engine & Approval Workflows", "Built an embedded Form.io JS WebView engine with bidirectional Flutter bridging, dynamic auto-height sizing, keyboard scroll coordination, and offline Arabic font injection to power multi-tier HR/finance approvals and Skeletonizer states."),
-                    ("Biometric Auth & Platform Interop", "Implemented FaceID/Fingerprint login backed by secure platform storage and resolved cross-platform WebView-to-PDF printing and Android 15+ native packaging compatibility via Swift/Kotlin platform bridges.")
-                ]
             },
             {
-                "name": "AppKey App (Zero-Knowledge Identity Vault & Smart Autofill)",
-                "links": [
-                    ("Apple Store", "https://apps.apple.com/us/app/appkey/id6827119695"),
-                    ("Google Play", "https://play.google.com/store/apps/details?id=com.mic.appkey")
+                "header": "AI-Augmented Full-Stack Systems Delivery (Architecture, Specs, Automated Verification & Production Deployment):",
+                "projects": [
+                    {
+                        "name": "",
+                        "bullets": [
+                            (
+                                "DesignCreator (designcreator.mic-ksa.com — Live) & LeaseRadar (Integrated with O-Anywhere)",
+                                "Architected, verified, and deployed a stateless Zero-DB ASP.NET Core 10 card "
+                                "studio (Blueprint Engine v2, Playwright Chromium, offline BiRefNet ONNX WASM "
+                                "background removal, Pure Vector/CMYK PDF export, 32 tests) and a plug-and-play "
+                                "ASP.NET Core 10 + SQL Server lease-opportunity API (942 auto-seeded "
+                                "opportunities, daily drift-safe sync cursor, Swagger/ETag/Rate Limiting, 20 tests).",
+                            ),
+                            (
+                                "Riyadh Food Intelligence & X Account Management Studio (@Aldhoubaei)",
+                                "Delivered a Clean Architecture ASP.NET Core 10 + SQL Server 2022 + Angular "
+                                "22 RTL market-pricing platform (Gemini integration, 171 automated xUnit "
+                                "tests) and a Zero-DB-Server ASP.NET Core 10 + SQLite WAL + Official X API "
+                                "v2 platform (OAuth 2.0 PKCE, AES-256-GCM token encryption, crash-resumable "
+                                "threads, Zero-LOH media upload, RBAC, 8 tests).",
+                            ),
+                            (
+                                "Ndemai / Rafiq (Multi-Platform AI Assistant)",
+                                "Directed AI-augmented delivery across Python FastAPI (Gemini + "
+                                "LlamaIndex/ChromaDB RAG + WebSockets), React 19 web, Tauri v2 desktop, and "
+                                "React Native 0.84 mobile, deployed as a self-healing Windows service.",
+                            ),
+                        ],
+                    },
                 ],
-                "bullets": [
-                    ("Flutter Vault Architecture & Client-Side E2EE", "Architected the primary Flutter mobile vault (Riverpod 3, Freezed, fpdart, Clean Architecture) implementing client-side AES-256-GCM zero-knowledge encryption, biometric unlock, and FFI-backed secret protection so plaintext credentials stay on-device."),
-                    ("AI-Assisted Native Autofill & Multi-Surface Delivery", "Leveraged AI-augmented engineering workflows to integrate native iOS Credential Provider (Swift) and Android Autofill/IME keyboard services (Kotlin), alongside supporting ASP.NET Core sync/policy APIs and web/extension companions."),
-                    ("Smart Form Mapping with Gemini API", "Integrated Google Gemini API with local secret redaction and deterministic fallbacks to classify web and mobile form schemas for accurate Arabic/English profile autofill.")
-                ]
             },
-            {
-                "name": "Home Secretary App (AI Voice-Agent & Smart Calling Platform)",
-                "links": [
-                    ("Apple Store", "https://apps.apple.com/us/app/%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D8%AA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A/id6807824158"),
-                    ("Google Play", "https://play.google.com/store/apps/details?id=com.mic.home_secretary")
-                ],
-                "bullets": [
-                    ("Flutter Client & Arabic Dictation State Machine", "Built the Flutter (Riverpod 3, Freezed, fpdart) mobile app featuring a custom ar-SA streaming dictation engine (watchdog timers, transient retry recovery, and transcript stitching over speech_to_text), WhatsApp OTP onboarding, and SSL pinning."),
-                    ("Real-Time Call Tracking & Hijri/Gregorian UX", "Engineered live outbound/inbound AI call status streaming via SignalR, interactive call summaries, contact/group disambiguation flows, and synchronized Umm Al-Qura Hijri/Gregorian task scheduling."),
-                    ("AI-Augmented Telephony & NLP Backend Integration", "Directed AI-assisted ASP.NET Core backend services connecting the Flutter client to Retell AI autonomous phone agents and Google Gemini API for Arabic natural-language appointment extraction.")
-                ]
-            },
-            {
-                "name": "Munasiq App (Shared Scheduling Platform)",
-                "links": [
-                    ("Apple Store", "https://apps.apple.com/us/app/%D9%85%D9%86%D8%B3%D9%82/id6758393913"),
-                    ("Google Play", "https://play.google.com/store/apps/details?id=com.mic.sharedCalendar")
-                ],
-                "bullets": [
-                    ("Cross-Platform Sync, Firestore Batches & Persistence", "Built and shipped across iOS, Android, and Web from a single Flutter codebase (Riverpod 3, Freezed, GoRouter) using Cloud Firestore atomic WriteBatch operations, conditional Drift/SQLite (sql-wasm on Web) caching, and live web update polling."),
-                    ("Custom Token OTP Auth & Deep-Link Previews", "Integrated Saudi SMS OTP authentication minting Firebase Custom Tokens under Firestore Security Rules, paired with GoRouter /join/:groupId group invite previews and post-login route restoration."),
-                    ("3-Source Calendar Merge, Hijri Engine & Reminders", "Merged shared group events, native OS calendars (device_calendar and Web RFC 5545 .ics export), and Saudi public holidays via a memoized Umm Al-Qura Hijri/Gregorian engine and timezone-aware local/FCM reminders.")
-                ]
-            }
-        ]
+        ],
     },
     {
-        "role_company": "Flutter Engineer - Becom Company - Tripoli, Libya",
-        "date": "March 2025 - Present (Full-Time On-Site & Remote: Mar – Nov 2025 | Part-Time Remote: Dec 2025 – Present)",
-        "intro": "Becom is a FinTech company delivering digital payment, e-commerce, and POS software ecosystems.",
-        "responsibilities": "Developing and maintaining production Android, iOS, and Sunmi POS Flutter applications while standardizing modular Clean Architecture, multi-gateway payment flows, SSL pinning, Firebase App Check, and FFI-based client secret protection.",
-        "contributions_header": "Key Contributions at Becom:",
-        "projects": [
+        "role": "Flutter Engineer",
+        "company": "Becom Company",
+        "location": "Tripoli, Libya",
+        "date": "March 2025 – Present (On-Site: Mar – Sep 2025 | Part-Time Remote: Sep 2025 – Present)",
+        "summary": (
+            "Developing and maintaining production Android, iOS, and Sunmi POS FinTech applications while "
+            "standardizing modular Clean Architecture, multi-gateway payments, SSL pinning, Firebase App Check, "
+            "and FFI-based client secret protection."
+        ),
+        "sections": [
             {
-                "name": "Albaraka Insurance App (Multi-Line InsurTech Platform)",
-                "links": [
-                    ("Apple Store", "https://apps.apple.com/us/app/البركة-للتأمين/id6755429999"),
-                    ("Google Play", "https://play.google.com/store/apps/details?id=ly.albaraka.insurancep")
+                "header": "Key Production Applications at Becom:",
+                "projects": [
+                    {
+                        "name": "Albaraka Insurance App (Multi-Line InsurTech Platform)",
+                        "links": [
+                            ("Apple Store", "https://apps.apple.com/us/app/البركة-للتأمين/id6755429999"),
+                            ("Google Play", "https://play.google.com/store/apps/details?id=ly.albaraka.insurancep"),
+                        ],
+                        "bullets": [
+                            (
+                                "Multi-Line Policies, ML Kit Passport OCR & 6 Payment Rails",
+                                "Engineered Vehicle, Orange Card, Marine, and Travel policy flows plus Claims "
+                                "and PDF viewing (Bloc/Cubit, Clean Architecture), featuring an on-device ML "
+                                "Kit MRZ/VIZ passport OCR scanner, 6 payment rails (Sadad, Adfali, Tadawul, "
+                                "Yusor Pay, Libyana Pay, Wallet), device integrity checks, FFI secret "
+                                "protection, and iOS privacy blur.",
+                            ),
+                        ],
+                    },
+                    {
+                        "name": "Sanad Customer App (B2C FinTech & Digital Services Super-App)",
+                        "links": [
+                            ("Apple Store", "https://apps.apple.com/us/app/%D8%B3%D9%86%D9%80%D8%AF/id6749844909"),
+                            ("Google Play", "https://play.google.com/store/apps/details?id=ly.becom.sanadcustomers&hl=en"),
+                        ],
+                        "bullets": [
+                            (
+                                "27-Module Super-App & Idempotent 5-Gateway Checkout",
+                                "Led feature-first Riverpod 3 (Freezed, fpdart) delivery across 27 modules "
+                                "(vouchers, eSIMs, QR ticketing, embedded insurance, GECOL electricity meters, "
+                                "KYC, 2FA, 3-decimal LYD wallets), integrating 5 gateways (Moamalat, Sadad, "
+                                "T-Lync, Adfali, Libyana Pay) with a unit-tested two-phase payment "
+                                "coordinator preventing double charges, PIN auth, and Play Integrity / App Attest.",
+                            ),
+                        ],
+                    },
+                    {
+                        "name": "Sanad Merchant App (B2B Reseller & POS Platform)",
+                        "links": [
+                            ("Apple Store", "https://apps.apple.com/us/app/سند-التاجر/id6770513889"),
+                            ("Google Play", "https://play.google.com/store/apps/details?id=ly.becom.sanadmerchantapp"),
+                        ],
+                        "extra_tag": "Sunmi POS Store",
+                        "bullets": [
+                            (
+                                "Multi-Flavor B2B POS, Sunmi Thermal Engine & GMS-Free Push",
+                                "Rebuilt in Flutter/Riverpod 3 (store/pos flavors) with sub-reseller ledgers, "
+                                "5 top-up rails, a dart:ui Canvas RTL bitmap thermal receipt engine for Sunmi "
+                                "V2/P2/P3 terminals (plus legacy Java bridge), live Socket.IO dynamic-QR sync, "
+                                "GMS-free Pushy MQTT alerts, and SHA-256 SSL pinning.",
+                            ),
+                        ],
+                    },
+                    {
+                        "name": "Sanad Agent App (Event Gate & Ticket Verification)",
+                        "links": [
+                            ("Apple Store", "https://apps.apple.com/us/app/سند-العميل/id6761775476"),
+                            ("Google Play", "https://play.google.com/store/apps/details?id=ly.becom.sanadCompany"),
+                        ],
+                        "bullets": [
+                            (
+                                "Two-Step QR Gate Check-In State Machine",
+                                "Built a COMPANY-role check-in app (Riverpod 3, fpdart, mobile_scanner) with "
+                                "validate-then-admit state transitions preventing accidental ticket burns, "
+                                "camera lifecycle guards, manual code fallback, and iOS privacy blur.",
+                            ),
+                        ],
+                    },
                 ],
-                "bullets": [
-                    ("Multi-Line Policies, Claims & ML Kit Passport OCR", "Engineered Compulsory Vehicle, Orange Card, Marine, and Travel policy flows plus Claims and PDF policy viewing (Bloc/Cubit, Clean Architecture), featuring an on-device ML Kit MRZ/VIZ passport OCR scanner and Libyan city normalization."),
-                    ("Multi-Gateway Payments, Wallet & Client Security", "Integrated Sadad, Adfali, Tadawul, Yusor Pay, Libyana Pay, and an in-app Wallet via OTP and server-verified WebView callbacks, paired with device integrity checks, FFI secret protection, iOS privacy blur, and FCM sync.")
-                ]
             },
-            {
-                "name": "Sanad Customer App (B2C FinTech & Digital Services Super-App)",
-                "links": [
-                    ("Apple Store", "https://apps.apple.com/us/app/%D8%B3%D9%86%D9%80%D8%AF/id6749844909"),
-                    ("Google Play", "https://play.google.com/store/apps/details?id=ly.becom.sanadcustomers&hl=en")
-                ],
-                "bullets": [
-                    ("Super-App Architecture, eSIM, QR Ticketing & KYC/2FA", "Led feature-first Riverpod 3 (Freezed, fpdart) development across 27 modules—spanning digital vouchers, eSIMs, event booking with QR ticket passes, embedded Vehicle/Travel insurance, KYC, 2FA, and 3-decimal LYD wallets."),
-                    ("5-Gateway Payments, GECOL & Idempotent Recovery", "Integrated Moamalat, Sadad, T-Lync, Adfali, and Libyana Pay alongside GECOL electricity meter profiles with auto-checkout, a unit-tested two-phase payment coordinator preventing double charges, PIN auth, and Play Integrity / App Attest.")
-                ]
-            },
-            {
-                "name": "Sanad Merchant App (B2B Reseller & POS Platform)",
-                "links": [
-                    ("Apple Store", "https://apps.apple.com/us/app/سند-التاجر/id6770513889"),
-                    ("Google Play", "https://play.google.com/store/apps/details?id=ly.becom.sanadmerchantapp")
-                ],
-                "extra_tag": "Sunmi POS Store",
-                "bullets": [
-                    ("Multi-Flavor B2B Reseller & 5-Gateway Top-Ups", "Rebuilt in Flutter and Riverpod 3 (store/pos flavors, Freezed, fpdart) with sub-reseller management, prepaid/debt/profit ledgers, profit conversion, GECOL sales, and Moamalat WebView JS, T-Lync, Sadad, Adfali, and LYPAY top-ups."),
-                    ("Sunmi POS Canvas Engine, Socket.IO & Pushy MQTT", "Engineered a dart:ui Canvas RTL bitmap thermal receipt engine for Sunmi V2/P2/P3 POS terminals (plus legacy Java POS bridge), live Socket.IO dynamic-QR cash/debt sync, GMS-free Pushy MQTT alerts, and SHA-256 SSL pinning.")
-                ]
-            },
-            {
-                "name": "Sanad Agent App (Event Gate & Ticket Verification)",
-                "links": [
-                    ("Apple Store", "https://apps.apple.com/us/app/سند-العميل/id6761775476"),
-                    ("Google Play", "https://play.google.com/store/apps/details?id=ly.becom.sanadCompany")
-                ],
-                "bullets": [
-                    ("Two-Step QR Gate Check-In & Resilient Scanner UX", "Built a COMPANY-role venue check-in app (Riverpod 3, fpdart, mobile_scanner) with a two-step validate-then-admit state machine preventing accidental ticket burns, camera lifecycle guards, manual code fallback, and iOS privacy blur.")
-                ]
-            }
-        ]
+        ],
     },
     {
-        "role_company": "Flutter Engineer - Ebtekar Information Systems Company (EISC) - Tripoli, Libya",
-        "date": "August 2023 - December 2024",
-        "intro": "Ebtekar Information Systems Company (EISC) is a full-service technology agency delivering mobile and media solutions for domestic and international clients.",
-        "responsibilities": "Full-lifecycle development, architecture, and delivery of production Android and iOS applications.",
-        "contributions_header": "Key Contributions at EISC:",
-        "projects": [
+        "role": "Flutter Engineer",
+        "company": "Ebtekar Information Systems Company (EISC)",
+        "location": "Tripoli, Libya",
+        "date": "August 2023 – December 2024",
+        "summary": (
+            "Full-lifecycle Flutter architecture, development, and store delivery of production Android and "
+            "iOS applications for domestic and international clients."
+        ),
+        "sections": [
             {
-                "name": "Lingo App (EdTech Live Classroom Platform)",
-                "links": [
-                    ("Apple Store", "https://apps.apple.com/us/app/lingo-%D9%84%D9%8A%D9%86%D9%82%D9%88/id1559887910"),
-                    ("Google Play", "https://play.google.com/store/apps/details?id=com.ebtekar.lingo")
+                "header": "Key Production Applications at EISC:",
+                "projects": [
+                    {
+                        "name": "Lingo App (EdTech Live Classroom Platform)",
+                        "links": [
+                            ("Apple Store", "https://apps.apple.com/us/app/lingo-%D9%84%D9%8A%D9%86%D9%82%D9%88/id1559887910"),
+                            ("Google Play", "https://play.google.com/store/apps/details?id=com.ebtekar.lingo"),
+                        ],
+                        "bullets": [
+                            (
+                                "Live Interactive Classrooms & On-Demand Learning",
+                                "Built live audio/video broadcasting with Agora Interactive Live Streaming, "
+                                "real-time classroom events over Laravel WebSockets, recorded lesson playback "
+                                "(audioplayers / video_player), and structured student learning paths.",
+                            ),
+                        ],
+                    },
+                    {
+                        "name": "Shin Aljaw App (Weather & Marine Forecasting Platform)",
+                        "links": [
+                            ("Apple Store", "https://apps.apple.com/us/app/%D8%B4%D9%86-%D8%A7%D9%84%D8%AC%D9%88/id6503896230?platform=iphone"),
+                            ("Google Play", "https://play.google.com/store/apps/details?id=com.ebtekar.shin_aljaw"),
+                        ],
+                        "bullets": [
+                            (
+                                "Localized Marine, Weather & Seasonal Modules",
+                                "Led end-to-end Flutter development (Riverpod, Dio caching, GoRouter, RTL/LTR "
+                                "theming) delivering real-time weather, coastal marine forecasts, trip "
+                                "planning, and regional agricultural calendars.",
+                            ),
+                        ],
+                    },
                 ],
-                "bullets": [
-                    ("Interactive Live Classrooms", "Built live audio and video lesson broadcasting using Agora Interactive Live Streaming and wired real-time in-session classroom events over Laravel WebSockets."),
-                    ("On-Demand Media & Learning Paths", "Integrated recorded lesson playback using audioplayers and video_player alongside automated lesson reminders and structured student learning paths.")
-                ]
             },
-            {
-                "name": "Shin Aljaw App (Weather & Marine Platform)",
-                "links": [
-                    ("Apple Store", "https://apps.apple.com/us/app/%D8%B4%D9%86-%D8%A7%D9%84%D8%AC%D9%88/id6503896230?platform=iphone"),
-                    ("Google Play", "https://play.google.com/store/apps/details?id=com.ebtekar.shin_aljaw")
-                ],
-                "bullets": [
-                    ("Forecasting, Marine & Seasonal Modules", "Led end-to-end development of a localized weather app covering real-time conditions, marine forecasts, trip planning, and seasonal agricultural calendars."),
-                    ("Caching, Routing & Localization", "Structured the app with Riverpod for state management, caching, and dependency injection, paired with Dio networking, GoRouter, and full RTL/LTR theming.")
-                ]
-            }
-        ]
+        ],
     },
     {
-        "role_company": "Flutter Engineer - Management Intelligence Company (MIC) - Riyadh, Saudi Arabia",
-        "date": "November 2019 - March 2022",
-        "intro": "Software firm building enterprise web systems and mobile applications tailored for real estate and property management enterprises in Saudi Arabia.",
-        "responsibilities": "Full-lifecycle Flutter mobile application development and REST API integration with ASP.NET Core Web API backends serving 3+ major Saudi real estate enterprises.",
-        "contributions_header": "Key Contributions at MIC:",
-        "projects": [
+        "role": "Flutter Engineer",
+        "company": "Management Intelligence Company (MIC)",
+        "location": "Riyadh, Saudi Arabia",
+        "date": "November 2019 – March 2022",
+        "summary": (
+            "Full-lifecycle Flutter mobile application development and REST API integration with ASP.NET Core "
+            "backends serving 3+ major Saudi real estate enterprises."
+        ),
+        "sections": [
             {
-                "name": "O-Anywhere App (v1 Initial Architecture)",
-                "bullets": [
-                    ("Mobile Foundation", "Contributed to the initial Android/iOS Flutter architecture, state management, and core task/communication workflows of MIC's internal enterprise platform.")
-                ]
+                "header": "Key Contributions at MIC:",
+                "projects": [
+                    {
+                        "name": "O-Anywhere (v1 Foundation) & Enterprise Workflow Integrations",
+                        "bullets": [
+                            (
+                                "Initial Mobile Architecture & Multi-Channel Alerts",
+                                "Contributed to the initial Android/iOS Flutter architecture and core "
+                                "task/communication workflows of O-Anywhere; integrated real-time approval "
+                                "alerts across Push, WhatsApp, and SMS channels and implemented "
+                                "Hijri/Gregorian billing schedule synchronization for Saudi real estate compliance.",
+                            ),
+                        ],
+                    },
+                ],
             },
-            {
-                "name": "Enterprise Notifications & Regional Billing Integration",
-                "bullets": [
-                    ("Multi-Channel Workflow Alerts", "Integrated real-time task and approval notifications across Push Notifications, WhatsApp, and SMS channels in coordination with ASP.NET Core Web API services."),
-                    ("Regional Hijri/Gregorian Billing Alignment", "Implemented Hijri/Gregorian date synchronization and billing schedule logic across mobile workflows to ensure Saudi real estate compliance.")
-                ]
-            }
-        ]
-    }
+        ],
+    },
 ]
 
 education_title = "Education"
 education = [
     {
-        "title": "Master in Information Technology – October 2018",
-        "institution": "University of Sciences and Technology, Omdurman, Sudan.",
-        "details": "Thesis: Data mining in economics, collecting and classifying public sentiment on the Sudanese economy from Twitter using RapidMiner Studio."
+        "degree": "Master of Science in Information Technology",
+        "date": "October 2018",
+        "institution": "University of Sciences and Technology — Omdurman, Sudan",
+        "details": (
+            "Thesis: Data mining in economics — collecting and classifying public sentiment on the Sudanese "
+            "economy from Twitter using RapidMiner Studio."
+        ),
     },
     {
-        "title": "Bachelor of Computer Sciences – October 2015",
-        "institution": "University of Sciences and Technology, Omdurman, Sudan.",
-        "details": "Final project: Native Java Android app for encrypted peer-to-peer voice calls over Wi-Fi Direct."
-    }
+        "degree": "Bachelor of Science in Computer Science",
+        "date": "October 2015",
+        "institution": "University of Sciences and Technology — Omdurman, Sudan",
+        "details": (
+            "Graduation Project: Native Java Android application for encrypted peer-to-peer voice calls over "
+            "Wi-Fi Direct."
+        ),
+    },
 ]
 
-languages_title = "Linguistic Abilities"
+languages_title = "Languages"
 languages = [
-    "Arabic (Native or Bilingual Proficiency)",
-    "English (Limited Working Proficiency)"
+    ("Arabic", "Native / Bilingual Proficiency"),
+    ("English", "Limited Working Proficiency (Technical Reading & Writing)"),
 ]
 
-references_title = "Professional References"
-references_text = "Available upon request."
 
 # ---------------------------------------------------------------------------
-# 1. HTML GENERATOR (for Pixel-Perfect PDF via Headless Chrome)
+# 1. HTML GENERATOR (ATS-Safe Arial Typography for Pixel-Perfect 3-Page PDF)
 # ---------------------------------------------------------------------------
 def generate_html(output_file):
     html_parts = []
-    
+
     html_parts.append("""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -254,135 +420,156 @@ def generate_html(output_file):
 <style>
     @page {
         size: A4;
-        margin: 14mm 17mm;
+        margin: 12mm 15.5mm;
     }
     *, *:before, *:after {
         box-sizing: border-box;
     }
     body {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-        color: #24292f;
+        font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        color: #1f2328;
         background: #ffffff;
-        line-height: 1.45;
-        font-size: 13.5px;
+        line-height: 1.4;
+        font-size: 12.75px;
         margin: 0;
         padding: 0;
+        hyphens: none;
+        -webkit-hyphens: none;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
     }
-    
+
     /* Header */
     .header {
         text-align: center;
-        margin-bottom: 18px;
+        margin-bottom: 13px;
     }
     .name {
-        font-size: 28px;
+        font-size: 26px;
         font-weight: 700;
-        color: #1f4e79;
-        margin: 0 0 4px 0;
-        letter-spacing: -0.3px;
+        color: #1b436b;
+        margin: 0 0 3px 0;
+        letter-spacing: -0.2px;
     }
     .title {
-        font-size: 15px;
+        font-size: 14.5px;
         font-weight: 700;
-        color: #24292f;
-        margin: 0 0 8px 0;
+        color: #1f2328;
+        margin: 0 0 6px 0;
     }
     .contact-line {
-        font-size: 12.5px;
+        font-size: 12px;
         color: #24292f;
-        line-height: 1.6;
+        line-height: 1.52;
     }
     .contact-line a {
         color: #0969da;
         text-decoration: underline;
     }
-    
+
     /* Section Headings */
     .section-title {
-        font-size: 16.5px;
+        font-size: 14.5px;
         font-weight: 700;
-        color: #1f4e79;
-        margin: 14px 0 0 0;
-        padding-bottom: 4px;
-        border-bottom: 1.5px solid #d0d7de;
+        color: #1b436b;
+        text-transform: uppercase;
+        letter-spacing: 0.35px;
+        margin: 13px 0 5px 0;
+        padding-bottom: 3px;
+        border-bottom: 1.5px solid #cbd5e1;
         page-break-after: avoid;
+        break-after: avoid;
     }
-    
+
     /* Paragraphs & Lists */
     p {
-        margin: 6px 0;
+        margin: 4.5px 0;
     }
     ul {
-        margin: 4px 0 8px 0;
-        padding-left: 20px;
+        margin: 3px 0 6px 0;
+        padding-left: 18px;
     }
     li {
-        margin-bottom: 4px;
-        line-height: 1.42;
+        margin-bottom: 3.5px;
+        line-height: 1.4;
         page-break-inside: avoid;
+        break-inside: avoid;
     }
-    
+
     /* Work Experience */
     .job-block {
         margin-top: 11px;
     }
+    .job-header {
+        page-break-after: avoid;
+        break-after: avoid;
+    }
     .job-title {
-        font-size: 14.5px;
+        font-size: 13.8px;
         font-weight: 700;
-        color: #1f4e79;
+        color: #1b436b;
         margin: 0;
-        page-break-after: avoid;
     }
-    .job-date {
-        font-size: 12px;
+    .job-meta {
+        font-size: 11.8px;
         font-style: italic;
-        color: #57606a;
-        margin: 1px 0 5px 0;
-        page-break-after: avoid;
+        color: #4b5563;
+        margin: 1px 0 4px 0;
     }
-    .job-intro {
-        font-size: 13.5px;
-        margin: 4px 0;
+    .job-summary {
+        font-size: 12.7px;
+        margin: 2px 0 5px 0;
+        color: #24292f;
     }
-    .job-resp {
-        font-size: 13.5px;
-        margin: 4px 0;
-    }
-    .job-contrib-title {
-        font-size: 13.5px;
+    .sub-header {
+        font-size: 12.6px;
         font-weight: 700;
-        margin: 8px 0 4px 0;
+        color: #1b436b;
+        margin: 7px 0 3px 0;
         page-break-after: avoid;
+        break-after: avoid;
+    }
+    .project-block {
+        margin-bottom: 4.5px;
+    }
+    .project-block.keep-project {
+        page-break-inside: avoid;
+        break-inside: avoid;
     }
     .project-title {
-        font-size: 13.5px;
+        font-size: 12.8px;
         font-weight: 700;
-        color: #1f2937;
-        margin: 8px 0 4px 0;
+        color: #111827;
+        margin: 5px 0 2px 0;
         page-break-after: avoid;
+        break-after: avoid;
     }
     .project-inline-links {
         font-weight: 400;
-        font-size: 12.5px;
-        color: #57606a;
+        font-size: 11.8px;
+        color: #4b5563;
     }
     .project-inline-links a {
         color: #0969da;
         text-decoration: underline;
     }
-    
-    /* Education */
+
+    /* Education & Languages */
     .edu-item {
-        margin-bottom: 8px;
+        margin-bottom: 6px;
         page-break-inside: avoid;
+        break-inside: avoid;
     }
     .edu-header {
         font-weight: 700;
+        color: #111827;
     }
-    .edu-sub {
-        margin-left: 14px;
+    .edu-meta {
+        color: #4b5563;
+        font-style: italic;
+    }
+    .edu-detail {
+        margin-top: 1px;
         color: #24292f;
     }
 </style>
@@ -401,18 +588,13 @@ def generate_html(output_file):
         </div>
     </div>
     """)
-    
+
     # Professional Summary
     html_parts.append(f"""
     <div class="section-title">{summary_title}</div>
     <p>{summary_text}</p>
-    <p><b>Core strengths:</b></p>
-    <ul>
     """)
-    for cs in core_strengths:
-        html_parts.append(f"    <li>{cs}</li>\n")
-    html_parts.append("</ul>\n")
-    
+
     # Technical Skills
     html_parts.append(f"""
     <div class="section-title">{skills_title}</div>
@@ -421,7 +603,7 @@ def generate_html(output_file):
     for skill_name, skill_val in skills:
         html_parts.append(f"    <li><b>{skill_name}:</b> {skill_val}</li>\n")
     html_parts.append("</ul>\n")
-    
+
     # Work Experience
     html_parts.append(f"""
     <div class="section-title">{experience_title}</div>
@@ -429,31 +611,39 @@ def generate_html(output_file):
     for job in jobs:
         html_parts.append(f"""
         <div class="job-block">
-            <div class="job-title">{job['role_company']}</div>
-            <div class="job-date">{job['date']}</div>
-            <div class="job-intro"><i>{job['intro']}</i></div>
-            <div class="job-resp"><b>Responsibilities:</b> {job['responsibilities']}</div>
-            <div class="job-contrib-title">{job['contributions_header']}</div>
+            <div class="job-header">
+                <div class="job-title">{job['role']} | {job['company']}</div>
+                <div class="job-meta">{job['location']} | {job['date']}</div>
+            </div>
+            <p class="job-summary">{job['summary']}</p>
         """)
-        for p in job['projects']:
-            links_html = ""
-            if p.get("links") or p.get("extra_tag"):
-                parts = [f'<a href="{url}">{label}</a>' for label, url in p.get("links", [])]
-                if p.get("extra_tag"):
-                    parts.append(f'<span>{p["extra_tag"]}</span>')
-                links_html = f' <span class="project-inline-links">— {" | ".join(parts)}</span>'
-            html_parts.append(f"""
-            <div class="project-title">{p['name']}{links_html}</div>
-            <ul>
-            """)
-            for lead, body in p['bullets']:
-                if lead:
-                    html_parts.append(f"    <li><b>{lead}:</b> {body}</li>\n")
-                else:
-                    html_parts.append(f"    <li>{body}</li>\n")
-            html_parts.append("</ul>\n")
-        html_parts.append("</div>\n")
-        
+        for sec in job["sections"]:
+            html_parts.append(f'            <div class="sub-header">{sec["header"]}</div>\n')
+            for p in sec["projects"]:
+                links_html = ""
+                if p.get("links") or p.get("extra_tag"):
+                    parts = [f'<a href="{url}">{label}</a>' for label, url in p.get("links", [])]
+                    if p.get("extra_tag"):
+                        parts.append(f'<span>{p["extra_tag"]}</span>')
+                    links_html = f' <span class="project-inline-links">— {" | ".join(parts)}</span>'
+                title_html = ""
+                block_cls = "project-block"
+                if p.get("name"):
+                    title_html = f'<div class="project-title">{p["name"]}{links_html}</div>'
+                    block_cls = "project-block keep-project"
+                html_parts.append(f"""
+            <div class="{block_cls}">
+                {title_html}
+                <ul>
+                """)
+                for lead, body in p["bullets"]:
+                    if lead:
+                        html_parts.append(f"                    <li><b>{lead}:</b> {body}</li>\n")
+                    else:
+                        html_parts.append(f"                    <li>{body}</li>\n")
+                html_parts.append("                </ul>\n            </div>\n")
+        html_parts.append("        </div>\n")
+
     # Education
     html_parts.append(f"""
     <div class="section-title">{education_title}</div>
@@ -462,89 +652,86 @@ def generate_html(output_file):
     for edu in education:
         html_parts.append(f"""
         <li class="edu-item">
-            <span class="edu-header">{edu['title']}</span><br>
-            <div class="edu-sub">{edu['institution']}<br>{edu['details']}</div>
+            <span class="edu-header">{edu['degree']}</span> <span class="edu-meta">| {edu['date']}</span><br>
+            <span>{edu['institution']}</span>
+            <div class="edu-detail">{edu['details']}</div>
         </li>
         """)
     html_parts.append("</ul>\n")
-    
+
     # Languages
     html_parts.append(f"""
     <div class="section-title">{languages_title}</div>
     <ul>
     """)
-    for lang in languages:
-        html_parts.append(f"    <li>{lang}</li>\n")
+    for lang_name, lang_level in languages:
+        html_parts.append(f"    <li><b>{lang_name}:</b> {lang_level}</li>\n")
     html_parts.append("</ul>\n")
-    
-    # References
-    html_parts.append(f"""
-    <div class="section-title">{references_title}</div>
-    <p>{references_text}</p>
-    """)
-    
+
     html_parts.append("""
 </body>
 </html>
 """)
-    
+
     with open(output_file, "w", encoding="utf-8") as f:
         f.write("".join(html_parts))
 
+
 # ---------------------------------------------------------------------------
-# 2. DOCX GENERATOR (Pixel-Matched Word Formatting)
+# 2. DOCX GENERATOR (ATS-Compliant Word Document Matching the 3-Page Layout)
 # ---------------------------------------------------------------------------
-def add_xml_hyperlink(paragraph, text, url):
+def add_xml_hyperlink(paragraph, text, url, font_size=9.5):
     part = paragraph.part
     r_id = part.relate_to(url, RELATIONSHIP_TYPE.HYPERLINK, is_external=True)
-    hyperlink = OxmlElement('w:hyperlink')
-    hyperlink.set(qn('r:id'), r_id)
-    new_run = Run(OxmlElement('w:r'), paragraph)
+    hyperlink = OxmlElement("w:hyperlink")
+    hyperlink.set(qn("r:id"), r_id)
+    new_run = Run(OxmlElement("w:r"), paragraph)
     new_run.text = text
-    new_run.font.color.rgb = RGBColor(9, 105, 218) # Clean professional link blue
+    new_run.font.color.rgb = RGBColor(9, 105, 218)
     new_run.font.underline = True
-    new_run.font.name = 'Arial'
-    new_run.font.size = Pt(10)
+    new_run.font.name = "Arial"
+    new_run.font.size = Pt(font_size)
     hyperlink.append(new_run._element)
     paragraph._p.append(hyperlink)
 
-def set_para_border_bottom(paragraph, color_hex="D0D7DE", sz="12"):
+
+def set_para_border_bottom(paragraph, color_hex="CBD5E1", sz="10"):
     p = paragraph._p
     pPr = p.get_or_add_pPr()
-    pBdr = OxmlElement('w:pBdr')
-    bottom = OxmlElement('w:bottom')
-    bottom.set(qn('w:val'), 'single')
-    bottom.set(qn('w:sz'), sz)
-    bottom.set(qn('w:space'), '4')
-    bottom.set(qn('w:color'), color_hex)
+    pBdr = OxmlElement("w:pBdr")
+    bottom = OxmlElement("w:bottom")
+    bottom.set(qn("w:val"), "single")
+    bottom.set(qn("w:sz"), sz)
+    bottom.set(qn("w:space"), "3")
+    bottom.set(qn("w:color"), color_hex)
     pBdr.append(bottom)
     pPr.append(pBdr)
 
+
 def generate_docx(filename):
     doc = Document()
-    
-    # Professional ATS Margins
+
+    # Standard A4 & ATS-safe margins matching the 3-page PDF budget
     for section in doc.sections:
-        section.top_margin = Inches(0.6)
-        section.bottom_margin = Inches(0.6)
-        section.left_margin = Inches(0.7)
-        section.right_margin = Inches(0.7)
-        
-    NAVY = RGBColor(31, 78, 121)    # #1F4E79 (Slate Navy)
-    DARK = RGBColor(36, 41, 47)     # #24292F (Dark Charcoal)
-    GRAY = RGBColor(87, 96, 106)    # #57606A (Muted Slate)
-    
-    # Normal Style default
-    normal_style = doc.styles['Normal']
-    normal_font = normal_style.font
-    normal_font.name = 'Arial'
-    normal_font.size = Pt(10.5)
-    normal_font.color.rgb = DARK
-    
-    # Helper functions
-    def add_run(p, text, size=10.5, bold=False, italic=False, color=DARK):
+        section.page_width = Inches(8.27)
+        section.page_height = Inches(11.69)
+        section.top_margin = Inches(0.52)
+        section.bottom_margin = Inches(0.52)
+        section.left_margin = Inches(0.62)
+        section.right_margin = Inches(0.62)
+
+    NAVY = RGBColor(27, 67, 107)    # #1B436B
+    DARK = RGBColor(31, 35, 40)     # #1F2328
+    GRAY = RGBColor(75, 85, 99)     # #4B5563
+
+    normal_style = doc.styles["Normal"]
+    normal_style.font.name = "Arial"
+    normal_style.font.size = Pt(10)
+    normal_style.font.color.rgb = DARK
+
+    def add_run(p, text, size=10, bold=False, italic=False, color=DARK):
         run = p.add_run(text)
-        run.font.name = 'Arial'
+        run.font.name = "Arial"
         run.font.size = Pt(size)
         run.bold = bold
         run.italic = italic
@@ -553,24 +740,24 @@ def generate_docx(filename):
 
     def add_sec_title(title_text):
         p = doc.add_paragraph()
-        p.paragraph_format.space_before = Pt(14)
-        p.paragraph_format.space_after = Pt(4)
+        p.paragraph_format.space_before = Pt(10)
+        p.paragraph_format.space_after = Pt(3.5)
         p.paragraph_format.line_spacing = 1.15
         p.paragraph_format.keep_with_next = True
-        add_run(p, title_text, size=13.5, bold=True, color=NAVY)
-        set_para_border_bottom(p, "D0D7DE", sz="12")
+        add_run(p, title_text.upper(), size=11.5, bold=True, color=NAVY)
+        set_para_border_bottom(p, "CBD5E1", sz="10")
         return p
 
     def add_bullet(lead="", body=""):
-        p = doc.add_paragraph(style='List Bullet')
-        p.paragraph_format.left_indent = Inches(0.25)
+        p = doc.add_paragraph(style="List Bullet")
+        p.paragraph_format.left_indent = Inches(0.24)
         p.paragraph_format.space_before = Pt(0)
         p.paragraph_format.space_after = Pt(2.5)
-        p.paragraph_format.line_spacing = 1.15
+        p.paragraph_format.line_spacing = 1.14
         p.paragraph_format.keep_together = True
         if lead:
-            add_run(p, f"{lead}: ", size=10.5, bold=True, color=DARK)
-        add_run(p, body, size=10.5, bold=False, color=DARK)
+            add_run(p, f"{lead}: ", size=9.8, bold=True, color=DARK)
+        add_run(p, body, size=9.8, bold=False, color=DARK)
         return p
 
     # --- Header ---
@@ -578,135 +765,116 @@ def generate_docx(filename):
     p_name.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p_name.paragraph_format.space_before = Pt(0)
     p_name.paragraph_format.space_after = Pt(2)
-    add_run(p_name, name, size=24, bold=True, color=NAVY)
-    
+    add_run(p_name, name, size=21, bold=True, color=NAVY)
+
     p_title = doc.add_paragraph()
     p_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p_title.paragraph_format.space_before = Pt(0)
-    p_title.paragraph_format.space_after = Pt(6)
-    add_run(p_title, title, size=12.5, bold=True, color=DARK)
-    
+    p_title.paragraph_format.space_after = Pt(4.5)
+    add_run(p_title, title, size=11.5, bold=True, color=DARK)
+
     p_contact = doc.add_paragraph()
     p_contact.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p_contact.paragraph_format.space_before = Pt(0)
-    p_contact.paragraph_format.space_after = Pt(10)
-    p_contact.paragraph_format.line_spacing = 1.25
-    
-    add_run(p_contact, f"{contact_location} | Email: ", size=10, color=DARK)
-    add_xml_hyperlink(p_contact, contact_email, f"mailto:{contact_email}")
-    add_run(p_contact, f" | Phone: {contact_phone}\n", size=10, color=DARK)
-    add_xml_hyperlink(p_contact, contact_linkedin_label, contact_linkedin)
-    add_run(p_contact, " | ", size=10, color=DARK)
-    add_xml_hyperlink(p_contact, contact_github_label, contact_github)
-    add_run(p_contact, " | ", size=10, color=DARK)
-    add_xml_hyperlink(p_contact, contact_portfolio_label, contact_portfolio)
+    p_contact.paragraph_format.space_after = Pt(7)
+    p_contact.paragraph_format.line_spacing = 1.22
+
+    add_run(p_contact, f"{contact_location} | Email: ", size=9.5, color=DARK)
+    add_xml_hyperlink(p_contact, contact_email, f"mailto:{contact_email}", font_size=9.5)
+    add_run(p_contact, f" | Phone: {contact_phone}\n", size=9.5, color=DARK)
+    add_xml_hyperlink(p_contact, contact_linkedin_label, contact_linkedin, font_size=9.5)
+    add_run(p_contact, " | ", size=9.5, color=DARK)
+    add_xml_hyperlink(p_contact, contact_github_label, contact_github, font_size=9.5)
+    add_run(p_contact, " | ", size=9.5, color=DARK)
+    add_xml_hyperlink(p_contact, contact_portfolio_label, contact_portfolio, font_size=9.5)
 
     # --- Professional Summary ---
     add_sec_title(summary_title)
-    
     p_sum = doc.add_paragraph()
-    p_sum.paragraph_format.space_before = Pt(4)
+    p_sum.paragraph_format.space_before = Pt(2)
     p_sum.paragraph_format.space_after = Pt(4)
-    p_sum.paragraph_format.line_spacing = 1.18
-    add_run(p_sum, summary_text, size=10.5, color=DARK)
-    
-    p_cs_title = doc.add_paragraph()
-    p_cs_title.paragraph_format.space_before = Pt(2)
-    p_cs_title.paragraph_format.space_after = Pt(2)
-    add_run(p_cs_title, "Core strengths:", size=10.5, bold=True, color=DARK)
-    
-    for cs in core_strengths:
-        add_bullet(body=cs)
-        
+    p_sum.paragraph_format.line_spacing = 1.16
+    add_run(p_sum, summary_text, size=9.8, color=DARK)
+
     # --- Technical Skills ---
     add_sec_title(skills_title)
     for skill_name, skill_val in skills:
         add_bullet(lead=skill_name, body=skill_val)
-        
+
     # --- Work Experience ---
     add_sec_title(experience_title)
     for job in jobs:
         p_job = doc.add_paragraph()
-        p_job.paragraph_format.space_before = Pt(10)
-        p_job.paragraph_format.space_after = Pt(0)
+        p_job.paragraph_format.space_before = Pt(8)
+        p_job.paragraph_format.space_after = Pt(0.5)
         p_job.paragraph_format.keep_with_next = True
-        add_run(p_job, job['role_company'], size=12, bold=True, color=NAVY)
-        
-        p_date = doc.add_paragraph()
-        p_date.paragraph_format.space_before = Pt(0)
-        p_date.paragraph_format.space_after = Pt(4)
-        p_date.paragraph_format.keep_with_next = True
-        add_run(p_date, job['date'], size=10, italic=True, color=GRAY)
-        
-        p_intro = doc.add_paragraph()
-        p_intro.paragraph_format.space_before = Pt(0)
-        p_intro.paragraph_format.space_after = Pt(3)
-        p_intro.paragraph_format.line_spacing = 1.15
-        add_run(p_intro, job['intro'], size=10.5, italic=True, color=DARK)
-        
-        p_resp = doc.add_paragraph()
-        p_resp.paragraph_format.space_before = Pt(0)
-        p_resp.paragraph_format.space_after = Pt(4)
-        p_resp.paragraph_format.line_spacing = 1.15
-        add_run(p_resp, "Responsibilities: ", size=10.5, bold=True, color=DARK)
-        add_run(p_resp, job['responsibilities'], size=10.5, color=DARK)
-        
-        p_contrib = doc.add_paragraph()
-        p_contrib.paragraph_format.space_before = Pt(4)
-        p_contrib.paragraph_format.space_after = Pt(2)
-        p_contrib.paragraph_format.keep_with_next = True
-        add_run(p_contrib, job['contributions_header'], size=10.5, bold=True, color=DARK)
-        
-        for p_item in job['projects']:
-            p_proj = doc.add_paragraph()
-            p_proj.paragraph_format.space_before = Pt(6)
-            p_proj.paragraph_format.space_after = Pt(2)
-            p_proj.paragraph_format.keep_with_next = True
-            add_run(p_proj, p_item['name'], size=10.5, bold=True, color=DARK)
-            
-            if p_item.get('links') or p_item.get('extra_tag'):
-                add_run(p_proj, " — ", size=10, bold=False, color=GRAY)
-                links_list = p_item.get('links', [])
-                for idx, (label, url) in enumerate(links_list):
-                    if idx > 0:
-                        add_run(p_proj, " | ", size=10, bold=False, color=GRAY)
-                    add_xml_hyperlink(p_proj, label, url)
-                if p_item.get('extra_tag'):
-                    if links_list:
-                        add_run(p_proj, " | ", size=10, bold=False, color=GRAY)
-                    add_run(p_proj, p_item['extra_tag'], size=10, bold=False, color=GRAY)
-            
-            for lead, body in p_item['bullets']:
-                add_bullet(lead=lead, body=body)
+        add_run(p_job, f"{job['role']} | {job['company']}", size=11, bold=True, color=NAVY)
+
+        p_meta = doc.add_paragraph()
+        p_meta.paragraph_format.space_before = Pt(0)
+        p_meta.paragraph_format.space_after = Pt(3)
+        p_meta.paragraph_format.keep_with_next = True
+        add_run(p_meta, f"{job['location']} | {job['date']}", size=9.4, italic=True, color=GRAY)
+
+        p_summary = doc.add_paragraph()
+        p_summary.paragraph_format.space_before = Pt(0)
+        p_summary.paragraph_format.space_after = Pt(3.5)
+        p_summary.paragraph_format.line_spacing = 1.14
+        add_run(p_summary, job["summary"], size=9.7, color=DARK)
+
+        for sec in job["sections"]:
+            p_sub = doc.add_paragraph()
+            p_sub.paragraph_format.space_before = Pt(4.5)
+            p_sub.paragraph_format.space_after = Pt(2)
+            p_sub.paragraph_format.keep_with_next = True
+            add_run(p_sub, sec["header"], size=9.8, bold=True, color=NAVY)
+
+            for p_item in sec["projects"]:
+                if p_item.get("name"):
+                    p_proj = doc.add_paragraph()
+                    p_proj.paragraph_format.space_before = Pt(3.5)
+                    p_proj.paragraph_format.space_after = Pt(1.5)
+                    p_proj.paragraph_format.keep_with_next = True
+                    add_run(p_proj, p_item["name"], size=9.8, bold=True, color=DARK)
+
+                    if p_item.get("links") or p_item.get("extra_tag"):
+                        add_run(p_proj, " — ", size=9.4, color=GRAY)
+                        links_list = p_item.get("links", [])
+                        for idx, (label, url) in enumerate(links_list):
+                            if idx > 0:
+                                add_run(p_proj, " | ", size=9.4, color=GRAY)
+                            add_xml_hyperlink(p_proj, label, url, font_size=9.4)
+                        if p_item.get("extra_tag"):
+                            if links_list:
+                                add_run(p_proj, " | ", size=9.4, color=GRAY)
+                            add_run(p_proj, p_item["extra_tag"], size=9.4, color=GRAY)
+
+                for lead, body in p_item["bullets"]:
+                    add_bullet(lead=lead, body=body)
 
     # --- Education ---
     add_sec_title(education_title)
     for edu in education:
-        p_edu = doc.add_paragraph(style='List Bullet')
-        p_edu.paragraph_format.left_indent = Inches(0.25)
+        p_edu = doc.add_paragraph(style="List Bullet")
+        p_edu.paragraph_format.left_indent = Inches(0.24)
         p_edu.paragraph_format.space_before = Pt(2)
-        p_edu.paragraph_format.space_after = Pt(0)
-        p_edu.paragraph_format.line_spacing = 1.15
-        add_run(p_edu, edu['title'], size=10.5, bold=True, color=DARK)
-        
+        p_edu.paragraph_format.space_after = Pt(0.5)
+        p_edu.paragraph_format.line_spacing = 1.14
+        p_edu.paragraph_format.keep_with_next = True
+        add_run(p_edu, edu["degree"], size=10, bold=True, color=DARK)
+        add_run(p_edu, f" | {edu['date']}", size=9.4, italic=True, color=GRAY)
+
         p_edu_sub = doc.add_paragraph()
-        p_edu_sub.paragraph_format.left_indent = Inches(0.45)
+        p_edu_sub.paragraph_format.left_indent = Inches(0.42)
         p_edu_sub.paragraph_format.space_before = Pt(0)
-        p_edu_sub.paragraph_format.space_after = Pt(4)
-        p_edu_sub.paragraph_format.line_spacing = 1.15
-        add_run(p_edu_sub, f"{edu['institution']}\n{edu['details']}", size=10.5, color=DARK)
+        p_edu_sub.paragraph_format.space_after = Pt(3.5)
+        p_edu_sub.paragraph_format.line_spacing = 1.14
+        add_run(p_edu_sub, f"{edu['institution']}\n{edu['details']}", size=9.6, color=DARK)
 
-    # --- Linguistic Abilities ---
+    # --- Languages ---
     add_sec_title(languages_title)
-    for lang in languages:
-        add_bullet(body=lang)
-
-    # --- Professional References ---
-    add_sec_title(references_title)
-    p_ref = doc.add_paragraph()
-    p_ref.paragraph_format.space_before = Pt(3)
-    p_ref.paragraph_format.space_after = Pt(2)
-    add_run(p_ref, references_text, size=10.5, color=DARK)
+    for lang_name, lang_level in languages:
+        add_bullet(lead=lang_name, body=lang_level)
 
     doc.save(filename)
 
@@ -716,27 +884,26 @@ if __name__ == "__main__":
     html_file = os.path.join(repo_root, "cv_render.html")
     pdf_file = os.path.join(repo_root, "Naji_Ezzeldien_CV.pdf")
     docx_file = os.path.join(repo_root, "Naji_Ezzeldien_CV.docx")
-    
-    print("Generating HTML...")
+
+    print("Generating ATS-compliant HTML...")
     generate_html(html_file)
-    
-    print("Generating Word Document (.docx)...")
+
+    print("Generating ATS-compliant Word Document (.docx)...")
     generate_docx(docx_file)
-    
+
     print("Converting HTML to PDF via Headless Chrome...")
     chrome_path = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
     cmd = [
         chrome_path,
-        "--headless",
+        "--headless=new",
         "--disable-gpu",
         "--no-pdf-header-footer",
         f"--print-to-pdf={pdf_file}",
-        html_file
+        f"file://{html_file}",
     ]
     subprocess.run(cmd, check=True)
-    
-    # Remove temporary html file
+
     if os.path.exists(html_file):
         os.remove(html_file)
-        
-    print("Both PDF and DOCX successfully generated with authentic professional formatting!")
+
+    print("Both PDF and DOCX successfully generated!")
