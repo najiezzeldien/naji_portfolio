@@ -61,10 +61,10 @@ skills = [
         "Retell AI Voice Agents, Google ML Kit OCR, Form.io",
     ),
     (
-        "AI-Augmented Interop & Full-Stack Delivery",
-        "Native iOS & Android Bridges / Geofencing / Autofill Extensions (Swift, Kotlin, Java), Dart FFI, "
-        "ASP.NET Core 10 Clean Architecture & SQL Server / SQLite WAL, Angular 22, Python FastAPI (RAG), "
-        "React / React Native / Tauri, Playwright, Chrome MV3, xUnit, IIS/Plesk & Git CI/CD",
+        "Supporting Interop & Backend (AI-Augmented)",
+        "iOS & Android Platform Bridges / Geofencing / Autofill Extensions (Swift, Kotlin, Java), Dart FFI, "
+        "ASP.NET Core 10 Clean Architecture & SQL Server / SQLite WAL, Angular RTL Dashboards, "
+        "Playwright, Chrome MV3, Automated Testing (xUnit), IIS/Plesk & Git CI/CD",
     ),
 ]
 
@@ -95,16 +95,16 @@ jobs = [
                                 "Ground-Up Flutter Rebuild & OData Workflows",
                                 "Rebuilt MIC's legacy multi-tenant mobile client from scratch in Flutter "
                                 "(Riverpod 3, GoRouter, Freezed, Clean Architecture) with custom Dio "
-                                "auth/tenant interceptors, OData filtering, multi-tier HR/finance/Riyadh Foods "
-                                "approvals, biometric login, and supporting ASP.NET C# integrations "
-                                "(Retell AI & LeaseRadar).",
+                                "auth/tenant interceptors, OData filtering, multi-tier HR, finance, and "
+                                "operational approvals, biometric login, and supporting ASP.NET C# "
+                                "integrations (Retell AI & LeaseRadar).",
                             ),
                             (
-                                "Form.io Engine & Native Background Geofencing",
+                                "Form.io Engine & AI-Assisted Background Geofencing Bridge",
                                 "Built an embedded Form.io JS WebView engine (dynamic auto-height, offline "
-                                "Arabic font injection, WebView-to-PDF printing) and led a native Android/iOS "
-                                "background attendance geofencing engine (19 Kotlin & 8 Swift modules with "
-                                "cellular-jump filtering, push-wake, and encrypted token storage).",
+                                "Arabic font injection, WebView-to-PDF printing) and integrated an AI-assisted "
+                                "Android/iOS background attendance geofencing bridge (Kotlin/Swift platform "
+                                "channels with cellular-jump filtering, push-wake, and encrypted token storage).",
                             ),
                         ],
                     },
@@ -188,7 +188,7 @@ jobs = [
                         "name": "",
                         "bullets": [
                             (
-                                "DesignCreator (designcreator.mic-ksa.com — Live) & LeaseRadar (Integrated with O-Anywhere)",
+                                "DesignCreator (Enterprise Print & Social Card Studio — Live) & LeaseRadar (Integrated with O-Anywhere)",
                                 "Architected, verified, and deployed a stateless Zero-DB ASP.NET Core 10 card "
                                 "studio (Blueprint Engine v2, Playwright Chromium, offline BiRefNet ONNX WASM "
                                 "background removal, Pure Vector/CMYK PDF export, 32 tests) and a plug-and-play "
@@ -196,18 +196,12 @@ jobs = [
                                 "opportunities, daily drift-safe sync cursor, Swagger/ETag/Rate Limiting, 20 tests).",
                             ),
                             (
-                                "Riyadh Food Intelligence & X Account Management Studio (@Aldhoubaei)",
+                                "Market & Pricing Intelligence Platform & Executive X Account Management Studio",
                                 "Delivered a Clean Architecture ASP.NET Core 10 + SQL Server 2022 + Angular "
-                                "22 RTL market-pricing platform (Gemini integration, 171 automated xUnit "
-                                "tests) and a Zero-DB-Server ASP.NET Core 10 + SQLite WAL + Official X API "
-                                "v2 platform (OAuth 2.0 PKCE, AES-256-GCM token encryption, crash-resumable "
-                                "threads, Zero-LOH media upload, RBAC, 8 tests).",
-                            ),
-                            (
-                                "Ndemai / Rafiq (Multi-Platform AI Assistant)",
-                                "Directed AI-augmented delivery across Python FastAPI (Gemini + "
-                                "LlamaIndex/ChromaDB RAG + WebSockets), React 19 web, Tauri v2 desktop, and "
-                                "React Native 0.84 mobile, deployed as a self-healing Windows service.",
+                                "22 RTL market-pricing intelligence platform (Gemini integration, 171 automated "
+                                "xUnit tests) and a Zero-DB-Server ASP.NET Core 10 + SQLite WAL + Official X "
+                                "API v2 editorial publishing platform (OAuth 2.0 PKCE, AES-256-GCM token "
+                                "encryption, crash-resumable threads, Zero-LOH media upload, RBAC, 8 tests).",
                             ),
                         ],
                     },

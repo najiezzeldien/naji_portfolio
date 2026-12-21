@@ -56,7 +56,7 @@ const translations = {
     "about.s4.title": "FinTech, POS Hardware & Realtime",
     "about.s4.desc": "Multi-rail payment gateways, Sunmi POS dart:ui Canvas thermal printing, SignalR, Socket.IO, WebSockets, Pushy MQTT, and Agora.",
     "about.s5.title": "AI Integrations & Augmented Delivery",
-    "about.s5.desc": "Integrating Gemini API, Retell AI voice agents, and ML Kit OCR into Flutter apps, plus structured AI-augmented delivery of native Swift/Kotlin bridges, ASP.NET Core 10 APIs, Angular/React web apps, and automated verification suites.",
+    "about.s5.desc": "Integrating Gemini API, Retell AI voice agents, and ML Kit OCR into Flutter apps, plus structured AI-augmented delivery of supporting Swift/Kotlin bridges, ASP.NET Core 10 APIs, Angular RTL dashboards, and automated verification suites.",
 
     // Experience
     "exp.eyebrow": "Career Trajectory",
@@ -65,7 +65,7 @@ const translations = {
     "exp.role.mic_current": "Senior Flutter Engineer",
     "exp.date.mic_current": "Oct 2025 – Present · On-Site",
     "exp.company.mic_current": "Management Intelligence Company (MIC) · Riyadh, Saudi Arabia",
-    "exp.desc.mic_current": "Rejoined Management Intelligence Company (MIC) to lead Flutter mobile architecture (Riverpod 3, Clean Architecture) and complex enterprise REST/OData integrations—rebuilding O-Anywhere with native background geofencing, shipping AppKey, Home Secretary, and Munasiq (iOS, Android & Web Wasm), engineering the 30-module Proplink real estate app, and directing AI-augmented engineering workflows for enterprise ASP.NET Core 10 & web production systems.",
+    "exp.desc.mic_current": "Rejoined Management Intelligence Company (MIC) to lead Flutter mobile architecture (Riverpod 3, Clean Architecture) and complex enterprise REST/OData integrations—rebuilding O-Anywhere with AI-assisted background geofencing, shipping AppKey, Home Secretary, and Munasiq (iOS, Android & Web Wasm), engineering the 30-module Proplink real estate app, and directing AI-augmented engineering workflows for 4 enterprise ASP.NET Core 10 production systems.",
     "exp.role.becom": "Flutter Engineer",
     "exp.date.becom": "Mar 2025 – Present · On-Site (Mar–Sep 2025) | Part-Time Remote (Sep 2025–Present)",
     "exp.company.becom": "Becom بِكُمْ Company · Tripoli, Libya",
@@ -79,7 +79,7 @@ const translations = {
     "exp.company.mic": "Management Intelligence Company (MIC) · Riyadh, Saudi Arabia",
     "exp.desc.mic": "Full-lifecycle Flutter mobile application development and REST API integration with ASP.NET Core backends serving 3+ major Saudi real estate enterprises—contributing to the v1 foundation of O-Anywhere, multi-channel workflow alerts (Push, WhatsApp, SMS), and Hijri/Gregorian billing schedule alignment.",
     "exp.tag.backend": "Enterprise REST Integration",
-    "exp.tag.aiSystems": "AI-Augmented Systems (5)",
+    "exp.tag.aiSystems": "AI-Augmented Systems (4)",
 
     // Projects
     "proj.eyebrow": "Production Portfolio",
@@ -102,7 +102,7 @@ const translations = {
     "proj.oanywhere.badge": "MIC · Enterprise Workflow",
     "proj.oanywhere.title": "O-Anywhere",
     "proj.oanywhere.platforms": "iOS · Android",
-    "proj.oanywhere.summary": "Ground-up Flutter UI/UX & Clean Architecture rebuild of MIC's multi-tenant enterprise workflow client featuring embedded Form.io rendering, a native Android/iOS background geofencing attendance engine, biometric auth, and supporting ASP.NET C# integrations.",
+    "proj.oanywhere.summary": "Ground-up Flutter UI/UX & Clean Architecture rebuild of MIC's multi-tenant enterprise workflow client featuring embedded Form.io rendering, an AI-assisted Android/iOS background geofencing attendance bridge, biometric auth, and enterprise OData integrations.",
 
     "proj.appkey.badge": "MIC · Security & Smart Autofill",
     "proj.appkey.title": "AppKey",
@@ -168,26 +168,22 @@ const translations = {
     "proj.leaseradar.platforms": "ASP.NET Core 10 · SQL Server API",
     "proj.leaseradar.summary": "Plug-and-play Clean Architecture lease-opportunity REST API integrated with O-Anywhere, featuring 942 auto-seeded Saudi opportunities, daily high-watermark drift-safe sync, Swagger/ETag/Rate Limiting, and 20 automated tests.",
 
-    "proj.riyadhfood.badge": "MIC · AI-Augmented Workflow · Enterprise",
-    "proj.riyadhfood.title": "Riyadh Food Intelligence",
-    "proj.riyadhfood.platforms": "ASP.NET Core 10 · Angular 22 · SQL Server",
-    "proj.riyadhfood.summary": "RTL-first market and pricing intelligence platform delivered via AI-augmented Clean Architecture workflows with EF Core 10, SQL Server 2022, Angular 22 Signals, Google Gemini integration, and 171 automated xUnit tests.",
+    "proj.marketintel.badge": "MIC · AI-Augmented Workflow · Enterprise",
+    "proj.marketintel.title": "Market & Pricing Intelligence",
+    "proj.marketintel.platforms": "ASP.NET Core 10 · Angular 22 · SQL Server",
+    "proj.marketintel.summary": "RTL-first FMCG market and retail pricing intelligence platform delivered via AI-augmented Clean Architecture workflows with EF Core 10, SQL Server 2022, Angular 22 Signals, Google Gemini integration, and 171 automated xUnit tests.",
 
-    "proj.ndemai.badge": "MIC · AI-Augmented Workflow · Multi-Platform",
-    "proj.ndemai.title": "Ndemai / Rafiq",
-    "proj.ndemai.platforms": "FastAPI · React 19 · Tauri v2 · React Native",
-    "proj.ndemai.summary": "Multi-platform AI assistant spanning Python FastAPI (Gemini + LlamaIndex/ChromaDB RAG + WebSockets), React 19 web, Tauri v2 desktop, and React Native 0.84 mobile, deployed as a self-healing Windows service.",
-
-    "proj.sheikhx.badge": "MIC · AI-Augmented Workflow · Zero-DB-Server",
-    "proj.sheikhx.title": "X Account Management Studio",
-    "proj.sheikhx.platforms": "ASP.NET Core 10 · SQLite WAL · X API v2",
-    "proj.sheikhx.summary": "Official X API v2 publishing and analytics platform (@Aldhoubaei) with embedded SQLite WAL, OAuth 2.0 PKCE, AES-256-GCM token encryption, crash-resumable threads, Zero-LOH media upload, RBAC, and 8 automated tests.",
+    "proj.xstudio.badge": "MIC · AI-Augmented Workflow · Zero-DB-Server",
+    "proj.xstudio.title": "Executive X Account Studio",
+    "proj.xstudio.platforms": "ASP.NET Core 10 · SQLite WAL · X API v2",
+    "proj.xstudio.summary": "Official X API v2 editorial publishing, scheduling, and analytics platform built with embedded SQLite WAL, OAuth 2.0 PKCE, AES-256-GCM token encryption, crash-resumable threads, Zero-LOH media upload, RBAC, and 8 automated tests.",
 
     // Store & Status Labels
     "store.apple": "App Store",
     "store.google": "Google Play",
     "store.pos": "Sunmi POS Store",
     "store.web": "Live Web",
+    "status.liveProd": "Live in Production",
     "status.prelaunch": "Pre-Launch (Release-Ready)",
     "status.aiWorkflow": "AI-Augmented Workflow",
     "status.integratedOa": "Integrated with O-Anywhere",
@@ -195,9 +191,9 @@ const translations = {
     // Skills
     "skills.eyebrow": "Technical Capabilities",
     "skills.title": "Skills & Ecosystem",
-    "skills.subtitle": "Deep hands-on Flutter & Dart mastery paired with disciplined AI-augmented platform interop and full-stack delivery.",
+    "skills.subtitle": "Deep hands-on Flutter & Dart mastery paired with disciplined AI-augmented platform interop and backend integration.",
     "skills.cat.languages": "Core Mobile & UI",
-    "skills.cat.frameworks": "AI-Augmented Interop & Full-Stack",
+    "skills.cat.frameworks": "Supporting Interop & Backend (AI-Augmented)",
     "skills.cat.state": "State Management & DI",
     "skills.cat.arch": "Architecture & Principles",
     "skills.cat.security": "Mobile Security & Auth",
@@ -210,7 +206,7 @@ const translations = {
     "skills.cleanArch": "Clean Architecture",
     "skills.cleanCode": "Clean Code & MVVM",
     "skills.e2ee": "Client-Side AES-256-GCM E2EE",
-    "skills.autofill": "iOS & Android Autofill Bridges",
+    "skills.autofill": "iOS & Android Geofencing & Autofill",
     "skills.ffi": "Dart FFI Integration",
     "skills.ssl": "SSL Pinning & App Attest",
     "skills.ndk": "Biometrics (Keychain / Keystore)",
@@ -306,7 +302,7 @@ const translations = {
     "about.s4.title": "التقنية المالية وأجهزة POS والاتصال الفوري",
     "about.s4.desc": "بوابات الدفع المتعددة، الطباعة الحرارية عبر dart:ui Canvas لأجهزة Sunmi POS، و SignalR و Socket.IO و WebSockets و Pushy MQTT و Agora.",
     "about.s5.title": "تكامل الذكاء الاصطناعي والتسليم المعزّز",
-    "about.s5.desc": "دمج Gemini API ووكلاء المكالمات Retell AI ومسح الجوازات بـ ML Kit OCR داخل تطبيقات Flutter، مع تسليم منظّم عبر AI-Augmented Workflows للجسور الأصلية (Swift/Kotlin) ومنظومات ASP.NET Core 10 و Angular/React والاختبارات المؤتمتة.",
+    "about.s5.desc": "دمج Gemini API ووكلاء المكالمات Retell AI ومسح الجوازات بـ ML Kit OCR داخل تطبيقات Flutter، مع تسليم منظّم عبر AI-Augmented Workflows للجسور الأصلية (Swift/Kotlin) ومنظومات ASP.NET Core 10 ولوحات Angular والاختبارات المؤتمتة.",
 
     // Experience
     "exp.eyebrow": "المسيرة المهنية",
@@ -315,7 +311,7 @@ const translations = {
     "exp.role.mic_current": "مهندس Flutter أول",
     "exp.date.mic_current": "أكتوبر 2025 – الحالي · حضوري",
     "exp.company.mic_current": "شركة الذكاء الإداري (MIC) · الرياض، المملكة العربية السعودية",
-    "exp.desc.mic_current": "عدتُ للانضمام إلى شركة الذكاء الإداري (MIC) لقيادة معمارية تطبيقات الجوّال بـ Flutter (Riverpod 3, Clean Architecture) وتكامل الأنظمة المؤسسية عبر REST/OData — شمل إعادة بناء O-Anywhere مع محرك الحضور الجغرافي الأصلي في الخلفية، وإطلاق AppKey والسكرتير المنزلي ومنسّق (iOS و Android و Web Wasm)، وبناء تطبيق Proplink العقاري (30 وحدة)، إلى جانب توجيه سير عمل الهندسة المعزّزة بالذكاء الاصطناعي لتسليم منظومات ASP.NET Core 10 والويب في الإنتاج.",
+    "exp.desc.mic_current": "عدتُ للانضمام إلى شركة الذكاء الإداري (MIC) لقيادة معمارية تطبيقات الجوّال بـ Flutter (Riverpod 3, Clean Architecture) وتكامل الأنظمة المؤسسية عبر REST/OData — شمل إعادة بناء O-Anywhere مع جسر الحضور الجغرافي في الخلفية، وإطلاق AppKey والسكرتير المنزلي ومنسّق (iOS و Android و Web Wasm)، وبناء تطبيق Proplink العقاري (30 وحدة)، إلى جانب توجيه سير عمل الهندسة المعزّزة بالذكاء الاصطناعي لتسليم 4 منظومات مؤسسية بـ ASP.NET Core 10.",
     "exp.role.becom": "مهندس Flutter",
     "exp.date.becom": "مارس 2025 – الحالي · حضوري (مارس–سبتمبر 2025) | جزئي عن بُعد (سبتمبر 2025–الحالي)",
     "exp.company.becom": "شركة بِكُمْ (Becom) · طرابلس، ليبيا",
@@ -329,7 +325,7 @@ const translations = {
     "exp.company.mic": "شركة الذكاء الإداري (MIC) · الرياض، المملكة العربية السعودية",
     "exp.desc.mic": "تطوير تطبيقات الجوّال بـ Flutter وربطها مع واجهات REST APIs المبنية بـ ASP.NET Core لخدمة 3+ من كبرى شركات العقارات في السعودية، شمل تأسيس النسخة الأولى من تطبيق O-Anywhere وتكامل إشعارات سير العمل (Push, WhatsApp, SMS) ومواءمة جداول الفوترة الهجرية والميلادية.",
     "exp.tag.backend": "تكامل الأنظمة المؤسسية REST",
-    "exp.tag.aiSystems": "منظومات معزّزة بالذكاء الاصطناعي (5)",
+    "exp.tag.aiSystems": "منظومات معزّزة بالذكاء الاصطناعي (4)",
 
     // Projects
     "proj.eyebrow": "أعمال إنتاجية موثّقة",
@@ -352,7 +348,7 @@ const translations = {
     "proj.oanywhere.badge": "MIC · أنظمة العمل المؤسسية",
     "proj.oanywhere.title": "O-Anywhere",
     "proj.oanywhere.platforms": "iOS · Android",
-    "proj.oanywhere.summary": "إعادة تصميم وبناء شامل لتطبيق إدارة سير العمل المؤسسي بـ Flutter (Riverpod 3, Clean Architecture) مع محرك Form.io، محرك حضور جغرافي أصلي في الخلفية (Kotlin/Swift)، المصادقة البيومترية، ومساهمات ربط بباك إند ASP.NET C#.",
+    "proj.oanywhere.summary": "إعادة تصميم وبناء شامل لتطبيق إدارة سير العمل المؤسسي بـ Flutter (Riverpod 3, Clean Architecture) مع محرك Form.io، جسر حضور جغرافي في الخلفية بمساندة الذكاء الاصطناعي (Kotlin/Swift)، المصادقة البيومترية، وتكامل OData المؤسسي.",
 
     "proj.appkey.badge": "MIC · الأمن السيبراني والتعبئة الذكية",
     "proj.appkey.title": "مفتاح التطبيقات (AppKey)",
@@ -418,26 +414,22 @@ const translations = {
     "proj.leaseradar.platforms": "ASP.NET Core 10 · SQL Server API",
     "proj.leaseradar.summary": "واجهة برمجية نظيفة قابلة للدمج مربوطة مع O-Anywhere لرصد 942 فرصة استئجار عقاري في السعودية مع مزامنة يومية مقاومة لانزلاق الصفحات و Swagger و ETag و Rate Limiting و20 اختباراً مؤتمتاً.",
 
-    "proj.riyadhfood.badge": "MIC · سير عمل AI-Augmented · مؤسسي",
-    "proj.riyadhfood.title": "منصة ذكاء السوق (Riyadh Food Intelligence)",
-    "proj.riyadhfood.platforms": "ASP.NET Core 10 · Angular 22 · SQL Server",
-    "proj.riyadhfood.summary": "منصة ذكاء سوق ومقارنة أسعار عربية بالكامل (RTL) مُنجَزة وفق Clean Architecture بـ ASP.NET Core 10 و SQL Server 2022 و Angular 22 Signals وتكامل Gemini و171 اختبار xUnit مؤتمت.",
+    "proj.marketintel.badge": "MIC · سير عمل AI-Augmented · مؤسسي",
+    "proj.marketintel.title": "منصة ذكاء السوق والتسعير",
+    "proj.marketintel.platforms": "ASP.NET Core 10 · Angular 22 · SQL Server",
+    "proj.marketintel.summary": "منصة ذكاء سوق ومقارنة أسعار تجزئة عربية بالكامل (RTL) مُنجَزة وفق Clean Architecture بـ ASP.NET Core 10 و SQL Server 2022 و Angular 22 Signals وتكامل Gemini و171 اختبار xUnit مؤتمت.",
 
-    "proj.ndemai.badge": "MIC · سير عمل AI-Augmented · متعدد المنصات",
-    "proj.ndemai.title": "نديم AI (Ndemai / Rafiq)",
-    "proj.ndemai.platforms": "FastAPI · React 19 · Tauri v2 · React Native",
-    "proj.ndemai.summary": "منظومة مساعد ذكي متعددة المنصات تشمل Python FastAPI (Gemini و LlamaIndex/ChromaDB RAG و WebSockets) وواجهة React 19 وتطبيق سطح مكتب Tauri v2 وتطبيق React Native 0.84 منشورة كخدمة Windows ذاتية التعافي.",
-
-    "proj.sheikhx.badge": "MIC · سير عمل AI-Augmented · Zero-DB-Server",
-    "proj.sheikhx.title": "استوديو إدارة حساب X (@Aldhoubaei)",
-    "proj.sheikhx.platforms": "ASP.NET Core 10 · SQLite WAL · X API v2",
-    "proj.sheikhx.summary": "منصة نشر وجدولة وتحليلات عبر Official X API v2 بقاعدة SQLite WAL مدمجة مع OAuth 2.0 PKCE وتشفير توكنات AES-256-GCM وسلاسل قابلة للاستئناف ورفع وسائط Zero-LOH وصلاحيات RBAC و8 اختبارات.",
+    "proj.xstudio.badge": "MIC · سير عمل AI-Augmented · Zero-DB-Server",
+    "proj.xstudio.title": "استوديو إدارة حسابات X التنفيذية",
+    "proj.xstudio.platforms": "ASP.NET Core 10 · SQLite WAL · X API v2",
+    "proj.xstudio.summary": "منصة نشر وجدولة وسلاسل وتحليلات عبر Official X API v2 بقاعدة SQLite WAL مدمجة مع OAuth 2.0 PKCE وتشفير توكنات AES-256-GCM وسلاسل قابلة للاستئناف ورفع وسائط Zero-LOH وصلاحيات RBAC و8 اختبارات.",
 
     // Store & Status Labels
     "store.apple": "App Store",
     "store.google": "Google Play",
     "store.pos": "متجر Sunmi POS",
     "store.web": "الرابط المباشر",
+    "status.liveProd": "يعمل في الإنتاج",
     "status.prelaunch": "مكتمل — قيد النشر",
     "status.aiWorkflow": "سير عمل AI-Augmented",
     "status.integratedOa": "مربوط مع O-Anywhere",
@@ -460,7 +452,7 @@ const translations = {
     "skills.cleanArch": "العمارة النظيفة (Clean Architecture)",
     "skills.cleanCode": "الكود النظيف و MVVM",
     "skills.e2ee": "تشفير محلي طرفي (AES-256-GCM)",
-    "skills.autofill": "جسور التعبئة التلقائية (iOS & Android)",
+    "skills.autofill": "جسور الحضور الجغرافي والتعبئة التلقائية",
     "skills.ffi": "تكامل Dart FFI",
     "skills.ssl": "ربط شهادات SSL و App Attest",
     "skills.ndk": "المصادقة البيومترية (Keychain / Keystore)",
@@ -514,11 +506,11 @@ const projectCaseStudies = {
       "Flutter",
       "Riverpod 3",
       "Clean Architecture",
-      "Native Geofencing (Kotlin & Swift)",
       "Form.io WebView Bridge",
       "Dio & OData REST APIs",
       "Biometric Auth",
-      "ASP.NET C# Integrations (Retell AI & LeaseRadar)"
+      "Geofencing Platform Bridge (AI-Assisted)",
+      "ASP.NET C# Integrations"
     ],
     en: {
       title: "O-Anywhere — Enterprise Workflow Platform",
@@ -527,8 +519,8 @@ const projectCaseStudies = {
       overview: "Redesigned and re-architected MIC's flagship internal operations and multi-tenant workflow mobile client from the ground up using Flutter (Riverpod 3, GoRouter, Freezed, Feature-First Clean Architecture), integrating seamlessly with MIC's enterprise OData backend.",
       highlights: [
         "Embedded Dynamic Form.io Engine: Built a bidirectional JavaScript-to-Flutter WebView bridge with dynamic auto-height sizing, keyboard scroll coordination, and offline Arabic font injection to render complex enterprise forms and multi-attachment uploads.",
-        "Native Background Geofencing & Attendance Engine: Led an Android/iOS background attendance monitoring layer (19 Kotlin & 8 Swift modules) featuring geofence zone classification, coarse cellular-jump filtering, push-wake triggers, and encrypted local token persistence.",
-        "Enterprise Approvals, Biometrics & Supporting Backend Bridges: Engineered multi-tier HR/finance/Riyadh Foods approval pipelines with custom Dio tenant/OData interceptors, FaceID/Fingerprint login, cross-platform WebView-to-PDF printing, and supporting ASP.NET C# integrations for Retell AI and LeaseRadar."
+        "AI-Assisted Background Geofencing Bridge: Integrated an Android/iOS background attendance monitoring bridge (Kotlin/Swift platform channels) featuring geofence zone classification, coarse cellular-jump filtering, push-wake triggers, and encrypted local token persistence.",
+        "Enterprise Approvals, Biometrics & Supporting Backend Bridges: Engineered multi-tier HR, finance, and operational approval pipelines with custom Dio tenant/OData interceptors, FaceID/Fingerprint login, cross-platform WebView-to-PDF printing, and supporting ASP.NET C# integrations for Retell AI and LeaseRadar."
       ]
     },
     ar: {
@@ -538,8 +530,8 @@ const projectCaseStudies = {
       overview: "قمت بإعادة تصميم وبناء تطبيق العمليات المؤسسية متعدد المستأجرين الخاص بشركة MIC بالكامل من الصفر باستخدام Flutter (Riverpod 3, GoRouter, Freezed, Clean Architecture) وربطه بالواجهة الخلفية المؤسسية عبر OData.",
       highlights: [
         "محرك نماذج Form.io الديناميكي: بناء جسر ثنائي الاتجاه بين WebView و Flutter مع ضبط الارتفاع التلقائي وتنسيق التمرير وحقن الخطوط العربية دون اتصال لعرض النماذج الإدارية المعقدة ورفع المرفقات.",
-        "محرك الحضور الجغرافي الأصلي في الخلفية: قيادة طبقة تتبع حضور جغرافي أصلية على Android و iOS (19 وحدة Kotlin و 8 وحدات Swift) مع تصنيف النطاقات الجغرافية وتصفية قفزات الأبراج الخلوية وإيقاظ الخلفية عبر Push وتشفير التوكن محلياً.",
-        "الاعتمادات والمصادقة البيومترية والربط الخلفي: هندسة مسارات اعتماد الموارد البشرية والمالية و Riyadh Foods عبر معترضات Dio/OData، تسجيل الدخول بالبصمة/FaceID، طباعة PDF من WebView، ومساهمات ربط في باك إند ASP.NET C# لكل من Retell AI و LeaseRadar."
+        "جسر الحضور الجغرافي في الخلفية (AI-Assisted): دمج جسر تتبع حضور جغرافي على Android و iOS عبر قنوات المنصات (Kotlin/Swift) مع تصنيف النطاقات الجغرافية وتصفية قفزات الأبراج الخلوية وإيقاظ الخلفية عبر Push وتشفير التوكن محلياً.",
+        "الاعتمادات والمصادقة البيومترية والربط الخلفي: هندسة مسارات اعتماد الموارد البشرية والمالية والعمليات عبر معترضات Dio/OData، تسجيل الدخول بالبصمة/FaceID، طباعة PDF من WebView، ومساهمات ربط في باك إند ASP.NET C# لكل من Retell AI و LeaseRadar."
       ]
     }
   },
@@ -911,9 +903,8 @@ const projectCaseStudies = {
   },
 
   designcreator: {
-    web: "https://designcreator.mic-ksa.com",
     pos: false,
-    statusKey: "status.aiWorkflow",
+    statusKey: "status.liveProd",
     stack: [
       "ASP.NET Core 10 (Zero-DB Stateless)",
       "Blueprint Engine v2",
@@ -927,7 +918,7 @@ const projectCaseStudies = {
       title: "DesignCreator — Zero-Database Card Design & Print Studio",
       org: "Management Intelligence Company (MIC) · Riyadh, KSA",
       role: "Architecture, Specifications, Verification & Production Deployment (AI-Augmented Workflow)",
-      overview: "Delivered via structured AI-augmented engineering workflows: a live, zero-database stateless card studio and REST API generating PSD-faithful social and offset-print (CMYK) cards at designcreator.mic-ksa.com.",
+      overview: "Delivered via structured AI-augmented engineering workflows: a live, zero-database stateless card studio and REST API generating PSD-faithful social and offset-print (CMYK) cards in production.",
       highlights: [
         "Declarative Blueprint Engine v2 & PSD Authoring: Dynamically renders editor forms from `template.json` definitions, supports browser-side `.psd` layer extraction (`ag-psd`), local `IndexedDB` projects with 30-step Undo/Redo, and secure admin template imports.",
         "Offline AI Background Removal & Print Precision: Runs `BiRefNet_lite` ONNX FP16 locally via WASM SIMD inside an isolated Chromium worker for clean portrait cutouts without server-side photo storage, exporting WhatsApp JPEG, 300 DPI PNG, Pure Vector PDF, and `/DeviceCMYK` print PDFs with 3mm bleed.",
@@ -938,7 +929,7 @@ const projectCaseStudies = {
       title: "استوديو التصميم (DesignCreator) — محرك تصميم وطباعة عديم قاعدة البيانات",
       org: "شركة الذكاء الإداري (MIC) · الرياض، السعودية",
       role: "المعمارية والمواصفات والتحقق المؤتمت والنشر الإنتاجي (AI-Augmented Workflow)",
-      overview: "منظومة إنتاجية منشورة على designcreator.mic-ksa.com تم تسليمها عبر سير عمل الهندسة المعزّزة بالذكاء الاصطناعي لتصميم وتوليد البطاقات بدقة الفوتوشوب لواتساب ومطابع الأوفست (CMYK) بدون أي قاعدة بيانات.",
+      overview: "منظومة إنتاجية تم تسليمها عبر سير عمل الهندسة المعزّزة بالذكاء الاصطناعي لتصميم وتوليد البطاقات بدقة الفوتوشوب لواتساب ومطابع الأوفست (CMYK) بدون أي قاعدة بيانات.",
       highlights: [
         "محرك القوالب التعريفي Blueprint Engine v2: توليد استمارات التحرير تلقائياً من ملفات `template.json` مع دعم استخراج طبقات ملفات Photoshop (`.psd`) محلياً، وحفظ محلي عبر `IndexedDB` مع تراجع/إعادة حتى 30 خطوة.",
         "عزل الخلفيات محلياً بالذكاء الاصطناعي ودقة الطباعة: تشغيل نموذج `BiRefNet_lite` ONNX عبر WASM داخل عامل Chromium معزول دون تخزين دائم للصور، مع تصدير WhatsApp JPEG و PNG 300 DPI و Pure Vector PDF وملفات طباعة `/DeviceCMYK`.",
@@ -982,7 +973,7 @@ const projectCaseStudies = {
     }
   },
 
-  riyadhfood: {
+  marketintel: {
     pos: false,
     statusKey: "status.aiWorkflow",
     stack: [
@@ -994,10 +985,10 @@ const projectCaseStudies = {
       "171 Automated xUnit Tests"
     ],
     en: {
-      title: "Riyadh Food Intelligence — Market & Pricing Analytics Platform",
+      title: "Market & Pricing Intelligence Platform",
       org: "Management Intelligence Company (MIC) · Riyadh, KSA",
       role: "Architecture, Automated Verification & Full-Stack Delivery (AI-Augmented Workflow)",
-      overview: "Delivered via structured AI-augmented engineering workflows: an RTL-first market intelligence platform enabling Riyadh Food to track retail pricing, competitor manufacturers, and global raw-material imports.",
+      overview: "Delivered via structured AI-augmented engineering workflows: an RTL-first FMCG market intelligence platform tracking retail pricing, competitor manufacturers, and global raw-material imports.",
       highlights: [
         "Clean Architecture Modular Monolith: Built across 5 strictly decoupled .NET 10 layers separating products from multi-pack SKU variants, catalog sync runs, price normalization rules, and RFC 7807 ProblemDetails error contracts.",
         "171 Automated xUnit Tests & Safe Fallback Policy: Verified domain pricing math, unit normalization, providers, and API endpoints with deterministic CI suites and a production Last-Known-Good catalog safeguard.",
@@ -1005,10 +996,10 @@ const projectCaseStudies = {
       ]
     },
     ar: {
-      title: "منصة ذكاء السوق (Riyadh Food Intelligence)",
+      title: "منصة ذكاء السوق وتسعير المنتجات",
       org: "شركة الذكاء الإداري (MIC) · الرياض، السعودية",
       role: "المعمارية والاختبار المؤتمت والتسليم المتكامل (AI-Augmented Workflow)",
-      overview: "منصة ذكاء سوق وتحليل أسعار عربية بالكامل (RTL) لصالح مصنع الرياض فود تم تسليمها عبر سير عمل الهندسة المعزّزة بالذكاء الاصطناعي لمتابعة أسعار التجزئة والمصانع المنافسة والواردات العالمية.",
+      overview: "منصة ذكاء سوق وتحليل أسعار تجزئة عربية بالكامل (RTL) تم تسليمها عبر سير عمل الهندسة المعزّزة بالذكاء الاصطناعي لمتابعة أسعار السوق والمصانع المنافسة والواردات العالمية.",
       highlights: [
         "معمارية Clean Architecture بـ 5 طبقات: فصل تام بين المنتج والعبوات (Product vs ProductVariant) وقواعد تطبيع الأسعار وسجلات المزامنة وعقود الأخطاء القياسية RFC 7807.",
         "171 اختبار xUnit مؤتمت وسياسة أمان للبيانات: تغطية شاملة لقواعد الكيانات والتطبيع والمزودات ونقاط الـ API مع حماية كتالوج الإنتاج (Last-Known-Good) ضد فشل الاتصال الخارجي.",
@@ -1017,42 +1008,7 @@ const projectCaseStudies = {
     }
   },
 
-  ndemai: {
-    pos: false,
-    statusKey: "status.aiWorkflow",
-    stack: [
-      "Python FastAPI & WebSockets",
-      "Google Gemini & LlamaIndex / ChromaDB (RAG)",
-      "React 19 + TypeScript + Vite",
-      "Tauri v2 Desktop",
-      "React Native 0.84 Mobile",
-      "Windows Service & Watchdog"
-    ],
-    en: {
-      title: "Ndemai / Rafiq — Multi-Platform AI Productivity Assistant",
-      org: "Management Intelligence Company (MIC) · Riyadh, KSA",
-      role: "Architecture, Orchestration & Multi-Surface Deployment (AI-Augmented Workflow)",
-      overview: "Directed via structured AI-augmented engineering workflows: an AI productivity suite unifying digital-twin communication drafting, meeting analysis, RAG knowledge retrieval, and workflow automation across Web, Desktop, and Mobile.",
-      highlights: [
-        "FastAPI & RAG Knowledge Backend: Built modular Python FastAPI services integrating Google Gemini, LlamaIndex + ChromaDB vector stores, PDF parsing (`pdfplumber`), PyJWT auth, and real-time WebSockets.",
-        "4-Surface Client Delivery: Coordinated unified feature parity across a React 19 + TanStack Router web app, Tauri v2 desktop package, and React Native 0.84 mobile client (`ndemai` with NativeWind, TanStack Query, and MMKV).",
-        "Self-Healing Production Operations: Packaged automated Windows service launchers, health-probe watchdogs, and database retry resilience scripts for reliable on-premise hosting."
-      ]
-    },
-    ar: {
-      title: "نديم AI (Ndemai / Rafiq) — منظومة مساعد ذكي متعددة المنصات",
-      org: "شركة الذكاء الإداري (MIC) · الرياض، السعودية",
-      role: "المعمارية والتوجيه والنشر متعدد المنصات (AI-Augmented Workflow)",
-      overview: "منظومة إنتاجية بالذكاء الاصطناعي تم توجيه تسليمها عبر سير عمل الهندسة المعزّزة بالذكاء الاصطناعي، تجمع التوأم الرقمي وصياغة التواصل وتحليل الاجتماعات ومحرك المعرفة RAG وأتمتة سير العمل عبر الويب وسطح المكتب والجوّال.",
-      highlights: [
-        "خادم FastAPI ومحرك معرفة RAG: بناء خدمات Python FastAPI معيارية تدمج Google Gemini و LlamaIndex و ChromaDB ومعالجة ملفات PDF ومصادقة JWT والاتصال اللحظي عبر WebSockets.",
-        "تسليم متزامن عبر 4 بيئات تشغيل: توحيد المزايا بين واجهة React 19 و TanStack Router وتطبيق سطح مكتب Tauri v2 وتطبيق جوّال React Native 0.84 (`ndemai`).",
-        "تشغيل إنتاجي ذاتي التعافي: تجهيز سكربتات تشغيل كخدمة Windows مع مراقب صحة (Watchdog) وإعادة اتصال تلقائي بقاعدة البيانات للاستضافة المحلية المستقرة."
-      ]
-    }
-  },
-
-  sheikhx: {
+  xstudio: {
     pos: false,
     statusKey: "status.aiWorkflow",
     stack: [
@@ -1064,7 +1020,7 @@ const projectCaseStudies = {
       "8 Automated Tests"
     ],
     en: {
-      title: "X Account Management Studio (@Aldhoubaei)",
+      title: "Executive X Account Management Studio",
       org: "Management Intelligence Company (MIC) · Riyadh, KSA",
       role: "Architecture, Security Governance & Delivery (AI-Augmented Workflow)",
       overview: "Delivered via structured AI-augmented engineering workflows: a self-contained ASP.NET Core 10 editorial publishing, scheduling, thread orchestration, and analytics studio integrated with the Official X API v2.",
@@ -1075,10 +1031,10 @@ const projectCaseStudies = {
       ]
     },
     ar: {
-      title: "استوديو إدارة حساب X (@Aldhoubaei)",
+      title: "استوديو إدارة حسابات X التنفيذية",
       org: "شركة الذكاء الإداري (MIC) · الرياض، السعودية",
       role: "المعمارية وحوكمة الأمان والتسليم (AI-Augmented Workflow)",
-      overview: "منصة نشر وجدولة وسلاسل وتحليلات عبر Official X API v2 تم تسليمها عبر سير عمل الهندسة المعزّزة بالذكاء الاصطناعي، تعمل ذاتياً بدون سيرفر قواعد بيانات خارجي بفضل SQLite WAL المدمج.",
+      overview: "منصة نشر وجدولة وسلاسل وتحليلات لحسابات X الرسمية عبر Official X API v2 تم تسليمها عبر سير عمل الهندسة المعزّزة بالذكاء الاصطناعي، تعمل ذاتياً بدون سيرفر قواعد بيانات خارجي بفضل SQLite WAL المدمج.",
       highlights: [
         "تخزين إنتاجي ACID بدون سيرفر قواعد بيانات: اعتماد SQLite WAL المدمج مع نسخ احتياطي ساخن تلقائي عبر `VACUUM INTO` وتدوير آخر 14 نسخة، مع جاهزية التحول الاختياري إلى SQL Server.",
         "تكامل X API v2 وحارس الميزانية: مصادقة OAuth 2.0 PKCE مع تشفير التوكنات بـ AES-256-GCM وقفل تدوير أحادي المسار، سلاسل تغريدات قابلة للاستئناف، رفع وسائط Zero-LOH، ومراقبة سقف الإنفاق.",
