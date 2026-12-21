@@ -69,7 +69,7 @@ const translations = {
     "exp.role.becom": "Flutter Engineer",
     "exp.date.becom": "Mar 2025 – Present · On-Site (Mar–Sep 2025) | Part-Time Remote (Sep 2025–Present)",
     "exp.company.becom": "Becom بِكُمْ Company · Tripoli, Libya",
-    "exp.desc.becom": "FinTech company delivering digital payment, e-commerce, and POS ecosystems. Developing and maintaining production Android, iOS, and Sunmi POS Flutter applications with modular Clean Architecture, multi-gateway payment flows, on-device ML Kit passport OCR, SSL pinning, App Check, and POS thermal printing.",
+    "exp.desc.becom": "FinTech company delivering digital payment, InsurTech, and POS ecosystems. Developing and maintaining production Android, iOS, and Sunmi POS Flutter applications with modular Clean Architecture, 6-gateway payment flows, on-device ML Kit passport OCR, 26 automated test suites, SSL pinning, App Check, and POS thermal printing.",
     "exp.role.ebtekar": "Flutter Engineer",
     "exp.date.ebtekar": "Aug 2023 – Dec 2024",
     "exp.company.ebtekar": "Ebtekar Information Systems Company (EISC) · Tripoli, Libya",
@@ -122,22 +122,22 @@ const translations = {
     "proj.albaraka.badge": "Becom · InsurTech",
     "proj.albaraka.title": "Albaraka Insurance",
     "proj.albaraka.platforms": "iOS · Android",
-    "proj.albaraka.summary": "Multi-line insurance platform covering Vehicle, Orange Card, Marine, and Travel policies plus Claims and Wallet—powered by Bloc/Cubit Clean Architecture, on-device ML Kit MRZ/VIZ passport OCR, and 6 Libyan payment rails.",
+    "proj.albaraka.summary": "Multi-line InsurTech app (Bloc/Cubit Clean Architecture) where I owned Claims and Wallet end-to-end, built an on-device ML Kit MRZ/VIZ passport OCR scanner, unified 6 Libyan payment rails, and contributed to Vehicle/Marine/Travel policy flows and FFI security.",
 
     "proj.sanad.badge": "Becom · FinTech Super-App",
     "proj.sanad.title": "Sanad Customer",
     "proj.sanad.platforms": "iOS · Android",
-    "proj.sanad.summary": "27-module B2C FinTech super-app uniting digital vouchers, international eSIMs, QR event ticketing, embedded insurance, GECOL electricity top-ups, KYC/2FA, and 5 payment gateways with Play Integrity & App Attest.",
+    "proj.sanad.summary": "26-module B2C FinTech super-app uniting digital vouchers, international eSIMs, QR ticketing, embedded insurance, GECOL meters, sales returns, auth-session validation, 6 payment gateways (incl. Yusser Pay), Play Integrity / App Attest, and 19 automated test suites.",
 
     "proj.merchant.badge": "Becom · B2B FinTech & POS",
     "proj.merchant.title": "Sanad Merchant",
     "proj.merchant.platforms": "iOS · Android · Sunmi POS",
-    "proj.merchant.summary": "Multi-flavor (store/pos) B2B reseller and POS platform featuring sub-reseller ledgers, a dart:ui Canvas RTL thermal bitmap engine for Sunmi V2/P2/P3 terminals, 5 payment gateways, Socket.IO QR sync, and Pushy MQTT.",
+    "proj.merchant.summary": "23-module multi-flavor (store/pos) B2B reseller and POS platform featuring sub-reseller hierarchies, prepaid/debt/profit ledgers, profit conversion & balance transfers, LYPAY & 5-rail top-ups, a dart:ui Canvas RTL thermal engine for Sunmi V2/P2/P3 POS, Socket.IO, Pushy MQTT, and 7 test suites.",
 
     "proj.sanadagent.badge": "Becom · Event Operations",
     "proj.sanadagent.title": "Sanad Agent",
     "proj.sanadagent.platforms": "iOS · Android",
-    "proj.sanadagent.summary": "Dedicated event gate & ticket verification app implementing a two-step validate-then-admit QR state machine to prevent accidental ticket burns, with camera lifecycle guards, manual fallback, and iOS privacy blur.",
+    "proj.sanadagent.summary": "Dedicated event gate & ticket verification app implementing a two-step validate-then-admit QR state machine preventing accidental ticket burns, paired with camera lifecycle guards, manual fallback, multi-environment FlavorConfig SSL pinning, and iOS privacy/debugger guards.",
 
     "proj.lingo.badge": "Ebtekar · EdTech Live Streaming",
     "proj.lingo.title": "Lingo",
@@ -315,7 +315,7 @@ const translations = {
     "exp.role.becom": "مهندس Flutter",
     "exp.date.becom": "مارس 2025 – الحالي · حضوري (مارس–سبتمبر 2025) | جزئي عن بُعد (سبتمبر 2025–الحالي)",
     "exp.company.becom": "شركة بِكُمْ (Becom) · طرابلس، ليبيا",
-    "exp.desc.becom": "شركة تقنية مالية تقدّم حلول الدفع الرقمي والتجارة الإلكترونية ونقاط البيع. تطوير وصيانة تطبيقات Flutter على أندرويد و iOS وأجهزة Sunmi POS بمعمارية نظيفة، بوابات دفع متعددة، مسح الجوازات على الجهاز بـ ML Kit OCR، ربط شهادات SSL، و App Check، والطباعة الحرارية.",
+    "exp.desc.becom": "شركة تقنية مالية تقدّم حلول الدفع الرقمي والتأمين ونقاط البيع. تطوير وصيانة تطبيقات Flutter على أندرويد و iOS وأجهزة Sunmi POS بمعمارية نظيفة، 6 بوابات دفع، مسح الجوازات على الجهاز بـ ML Kit OCR، و26 حزمة اختبارات مؤتمتة، وربط شهادات SSL، و App Check، والطباعة الحرارية.",
     "exp.role.ebtekar": "مهندس Flutter",
     "exp.date.ebtekar": "أغسطس 2023 – ديسمبر 2024",
     "exp.company.ebtekar": "شركة ابتكار لنظم المعلومات (EISC) · طرابلس، ليبيا",
@@ -368,22 +368,22 @@ const translations = {
     "proj.albaraka.badge": "بِكُمْ · التأمين الرقمي",
     "proj.albaraka.title": "البركة للتأمين",
     "proj.albaraka.platforms": "iOS · Android",
-    "proj.albaraka.summary": "منصة تأمين شاملة لوثائق المركبات والبطاقة البرتقالية والبحري والسفر والمطالبات والمحفظة، مبنية بـ Bloc/Cubit و Clean Architecture ومزوّدة بماسح جوازات ذكي على الجهاز (ML Kit MRZ/VIZ OCR) و6 قنوات دفع ليبية.",
+    "proj.albaraka.summary": "تطبيق تأمين متعدد الوثائق (Bloc/Cubit, Clean Architecture) قمت فيه ببناء وحدتَي المطالبات والمحفظة بالكامل، وماسح الجوازات الذكي على الجهاز (ML Kit MRZ/VIZ OCR)، وتوحيد تدفقات 6 قنوات دفع ليبية، مع المساهمة في وثائق المركبات والبحري والسفر وحماية FFI.",
 
     "proj.sanad.badge": "بِكُمْ · تطبيق مالي شامل",
     "proj.sanad.title": "سند (Sanad Customer)",
     "proj.sanad.platforms": "iOS · Android",
-    "proj.sanad.summary": "تطبيق خدمات مالية ورقمية شامل (Super-App بـ 27 وحدة Riverpod 3) يجمع القسائم الرقمية، شرائح eSIM، تذاكر الفعاليات QR، التأمين المدمج، شحن الكهرباء GECOL، و5 بوابات دفع مع Play Integrity و App Attest.",
+    "proj.sanad.summary": "تطبيق خدمات مالية ورقمية شامل (Super-App بـ 26 وحدة Riverpod 3) يجمع القسائم الرقمية، شرائح eSIM، تذاكر الفعاليات QR، التأمين المدمج، شحن الكهرباء GECOL، مرتجعات المبيعات، التحقق من الجلسات، و6 بوابات دفع (بما فيها يسر باي) مع 19 حزمة اختبارات مؤتمتة.",
 
     "proj.merchant.badge": "بِكُمْ · نقاط البيع والتجار",
     "proj.merchant.title": "سند التاجر",
     "proj.merchant.platforms": "iOS · Android · Sunmi POS",
-    "proj.merchant.summary": "منصة تجار وموزعين متعددة البيئات (store/pos) تشمل إدارة الموزعين الفرعيين، محافظ الآجل والأرباح، محرك طباعة حرارية عبر dart:ui Canvas لأجهزة Sunmi POS، و5 قنوات دفع ومزامنة Socket.IO وإشعارات Pushy MQTT.",
+    "proj.merchant.summary": "منصة تجار وموزعين من 23 وحدة برمجية (store/pos) تشمل هرمية الموزعين الفرعيين، دفاتر الرصيد المسبق والمديونية والأرباح، تحويل ونقل الأرباح، طلبات شحن LYPAY و5 قنوات دفع، محرك طباعة حرارية عبر dart:ui Canvas لأجهزة Sunmi POS، ومزامنة Socket.IO و Pushy MQTT و7 حزم اختبارات.",
 
     "proj.sanadagent.badge": "بِكُمْ · عمليات الفعاليات",
     "proj.sanadagent.title": "سند العميل (Sanad Agent)",
     "proj.sanadagent.platforms": "iOS · Android",
-    "proj.sanadagent.summary": "تطبيق التحقق من تذاكر الفعاليات عند البوابات يطبّق آلة حالة من خطوتين (فحص بيانات التذكرة ثم تأكيد الدخول) لمنع إحراق التذاكر بالخطأ، مع حراس دورة حياة الكاميرا والإدخال اليدوي وتمويه الخصوصية على iOS.",
+    "proj.sanadagent.summary": "تطبيق التحقق من تذاكر الفعاليات عند البوابات يطبّق آلة حالة من خطوتين (فحص التذكرة ثم تأكيد الدخول) لمنع إحراق التذاكر بالخطأ، مع حراس دورة حياة الكاميرا والإدخال اليدوي وربط شهادات SSL متعدد البيئات وحماية الخصوصية على iOS.",
 
     "proj.lingo.badge": "ابتكار · التعليم التفاعلي",
     "proj.lingo.title": "لينقو (Lingo)",
@@ -653,33 +653,33 @@ const projectCaseStudies = {
     pos: false,
     stack: [
       "Flutter",
-      "Bloc / Cubit",
-      "Clean Architecture",
+      "Bloc / Cubit & Dartz",
+      "Layer-First Clean Architecture",
+      "Claims & Wallet Modules",
       "Google ML Kit OCR (MRZ/VIZ)",
       "6 Libyan Payment Gateways",
-      "PDF Policy Viewer",
-      "FFI Secret Protection"
+      "PDF Policy Viewer & FFI Security"
     ],
     en: {
       title: "Albaraka Insurance — Digital InsurTech & Claims Platform",
       org: "Becom بِكُمْ Company · Tripoli, Libya",
-      role: "Flutter Mobile Engineer",
-      overview: "Engineered a full-service mobile insurance platform (Bloc/Cubit, Clean Architecture) enabling policyholders to quote, purchase, pay for, and manage Vehicle, Orange Card, Marine, and Travel insurance policies, file claims, and view official PDF certificates.",
+      role: "Flutter Mobile Engineer (Core 3-Engineer Mobile Team)",
+      overview: "Delivered key core modules within an 844-file Layer-First Clean Architecture (Bloc/Cubit, Dartz, get_it, GoRouter) mobile insurance platform enabling policyholders to quote, issue, pay for, and manage Vehicle, Orange Card, Marine, and Travel policies, submit claims, and view official PDF certificates.",
       highlights: [
+        "End-to-End Claims & Wallet Ownership: Designed and implemented the complete Claims submission/tracking workflows and in-app digital Wallet architecture across presentation (Blocs/UI), domain, and data layers.",
         "On-Device ML Kit Passport Scanner: Built a real-time camera OCR pipeline parsing ICAO MRZ lines and VIZ passport fields locally on-device with Libyan city normalization to eliminate manual data entry errors.",
-        "6-Gateway Libyan Payment Orchestration: Unified Sadad, Adfali, Tadawul, Yusor Pay, Libyana Pay, and in-app Wallet top-ups/checkout flows via OTP and server-verified WebView callbacks.",
-        "Client Security & Policy UX: Integrated device integrity checks, FFI-based secret protection, iOS app-switcher privacy blur, and real-time FCM policy notifications."
+        "6-Gateway Payment Unification & Security: Integrated Libyana Pay and consolidated multi-gateway payment status verification across 6 rails (Sadad, Adfali, Tadawul, Yusor Pay, Libyana Pay, Wallet), alongside policy flow contributions, FFI secret protection, and iOS app-switcher privacy blur."
       ]
     },
     ar: {
       title: "البركة للتأمين — منصة التأمين الرقمي وإدارة المطالبات",
       org: "شركة بِكُمْ (Becom) · طرابلس، ليبيا",
-      role: "مهندس تطبيقات Flutter",
-      overview: "هندسة وتطوير منصة تأمين رقمية متكاملة (Bloc/Cubit, Clean Architecture) تتيح للعملاء إصدار وإدارة وثائق تأمين المركبات، البطاقة البرتقالية، التأمين البحري، وتأمين السفر، إلى جانب رفع المطالبات واستعراض الوثائق الرسمية بصيغة PDF.",
+      role: "مهندس تطبيقات Flutter (ضمن الفريق الأساسي للتطبيق)",
+      overview: "تطوير وحدات جوهرية ضمن منصة تأمين رقمية متكاملة من 844 ملف برمجي بمعمارية Layer-First Clean Architecture (Bloc/Cubit, Dartz, get_it, GoRouter) لإصدار وإدارة وثائق المركبات والبطاقة البرتقالية والبحري والسفر ورفع المطالبات واستعراض شهادات PDF.",
       highlights: [
+        "ملكية كاملة لوحدتَي المطالبات والمحفظة: تصميم وبناء مسارات تقديم ومتابعة المطالبات التأمينية والمنظومة المالية للمحفظة الرقمية بالكامل عبر طبقات العرض (Blocs/UI) والنطاق والبيانات.",
         "ماسح الجوازات الذكي على الجهاز: بناء خط معالجة كاميرا فوري باستخدام Google ML Kit لقراءة حقول MRZ و VIZ من جوازات السفر محليًا بدقة عالية دون إرسال الصور لخوادم خارجية.",
-        "منظومة دفع بـ 6 قنوات محلية: توحيد تجربة الدفع وشحن المحفظة عبر (سداد، ادفعلي، تداول، يسر باي، ليبيانا باي، والمحفظة الرقمية) مع معالجة موثوقة لحالات التحقق عبر OTP و WebView.",
-        "أمان التطبيق وتجربة الوثائق: دمج فحوصات سلامة الجهاز وحماية مفاتيح الربط عبر FFI وتمويه شاشة التطبيق في الخلفية على iOS وإشعارات FCM."
+        "توحيد 6 بوابات دفع وأمان التطبيق: دمج ليبيانا باي وتوحيد التحقق من حالة الدفع عبر 6 قنوات (سداد، ادفعلي، تداول، يسر باي، ليبيانا باي، والمحفظة الرقمية)، إلى جانب المساهمة في مسارات الوثائق وحماية FFI وتمويه الخصوصية على iOS."
       ]
     }
   },
@@ -690,33 +690,33 @@ const projectCaseStudies = {
     pos: false,
     stack: [
       "Flutter",
-      "Riverpod 3 (27 Modules)",
+      "Riverpod 3 (26 Modules)",
       "Freezed & fpdart",
+      "6 Payment Gateways (incl. Yusser Pay)",
+      "Auth Session Architecture",
       "Play Integrity & App Attest",
-      "5 Payment Gateways",
-      "eSIM & QR Ticketing",
-      "KYC & 2FA"
+      "19 Automated Test Suites"
     ],
     en: {
       title: "Sanad Customer — B2C FinTech & Digital Services Super-App",
       org: "Becom بِكُمْ Company · Tripoli, Libya",
-      role: "Flutter Mobile Engineer",
-      overview: "Architected and scaled a 27-module B2C FinTech super-app serving consumers across Libya with instant digital vouchers, global eSIM provisioning, event ticket booking, embedded insurance, and utility payments.",
+      role: "Lead Contributor — Flutter Mobile Engineer",
+      overview: "Architected and scaled a 26-module, 791-file B2C FinTech super-app serving consumers across Libya with instant digital vouchers, global eSIM provisioning, QR event ticketing, embedded insurance, GECOL utility top-ups, and sales returns.",
       highlights: [
-        "Modular 27-Feature Super-App: Structured independent domain modules under Riverpod 3 (Freezed, fpdart) covering telecom/gaming vouchers, international eSIMs, QR event passes, Vehicle/Travel insurance, and GECOL electricity meter profiles.",
-        "Idempotent 5-Gateway Checkout: Integrated Moamalat, Sadad, T-Lync, Adfali, and Libyana Pay with a unit-tested two-phase payment coordinator preventing double charges, alongside 3-decimal LYD wallets, KYC, and 2FA.",
-        "Defense-in-Depth Attestation: Combined Firebase App Check (Play Integrity on Android & App Attest on iOS), PIN authentication, SSL certificate pinning, and client secret protection."
+        "Modular 26-Feature Super-App & Sales Returns: Structured independent feature modules under Riverpod 3 (Freezed, fpdart, GoRouter) covering telecom/gaming vouchers, international eSIMs, QR event passes, embedded insurance, GECOL electricity meters, and customer sales-return workflows.",
+        "Idempotent 6-Gateway Checkout & Precision LYD Ledger: Integrated Yusser Pay alongside Moamalat, Sadad, T-Lync, Adfali, and Libyana Pay (6 gateways) under a unit-tested two-phase payment coordinator preventing double charges, paired with downward-truncated 3-decimal LYD balance formatting.",
+        "Auth-Session Validation & 19 Automated Test Suites: Engineered centralized auth-session lifecycle validation, Firebase App Check (Play Integrity & App Attest), PIN/KYC/2FA security, SSL pinning, and 19 automated unit/widget test suites."
       ]
     },
     ar: {
       title: "سند (Sanad Customer) — تطبيق الخدمات المالية والرقمية الشامل",
       org: "شركة بِكُمْ (Becom) · طرابلس، ليبيا",
-      role: "مهندس تطبيقات Flutter",
-      overview: "تطوير وتوسيع تطبيق Super-App مالي وخدمي يضم 27 وحدة برمجية مستقلة لخدمة الأفراد في القسائم الرقمية، الشرائح الدولية eSIM، تذاكر الفعاليات، التأمين المدمج، وخدمات الكهرباء.",
+      role: "المساهم الهندسي الأول — مهندس تطبيقات Flutter",
+      overview: "تطوير وتوسيع تطبيق Super-App مالي وخدمي يضم 26 وحدة برمجية مستقلة (791 ملف Dart) لخدمة الأفراد في القسائم الرقمية، الشرائح الدولية eSIM، تذاكر الفعاليات، التأمين المدمج، شحن الكهرباء، ومرتجعات المبيعات.",
       highlights: [
-        "معمارية معيارية من 27 وحدة: تنظيم التطبيق بـ Riverpod 3 (Freezed, fpdart) ليشمل بطاقات الشحن والألعاب، شرائح eSIM، حجز الفعاليات بتذاكر QR، وثائق تأمين المركبات والسفر، وملفات عدادات الكهرباء (GECOL).",
-        "منسق دفع محمي من التكرار عبر 5 بوابات: ربط بوابات (معاملات، سداد، T-Lync، ادفعلي، ليبيانا باي) مع منسق دفع ثنائي المرحلة مختبر برمجيًا لمنع الخصم المزدوج، ومحافظ بالدينار الليبي، وتوثيق KYC و 2FA.",
-        "موثوقية وحماية التطبيق: تفعيل Play Integrity على أندرويد و App Attest على iOS عبر Firebase App Check مع رمز PIN وربط شهادات SSL."
+        "معمارية معيارية من 26 وحدة ومرتجعات المبيعات: تنظيم التطبيق بـ Riverpod 3 (Freezed, fpdart, GoRouter) ليشمل بطاقات الشحن والألعاب، شرائح eSIM، تذاكر الفعاليات QR، وثائق التأمين، عدادات الكهرباء (GECOL)، ومسارات مرتجعات المبيعات.",
+        "منسق دفع محمي من التكرار عبر 6 بوابات ودقة الدينار الليبي: ربط بوابة يسر باي إلى جانب معاملات وسداد و T-Lync وادفعلي وليبيانا باي (6 بوابات) مع منسق دفع ثنائي المرحلة يمنع الخصم المزدوج، واقتطاع دقيق لرصيد المحفظة بـ 3 خانات عشرية (LYD) لمنع أخطاء التقريب.",
+        "حوكمة جلسات المصادقة و19 حزمة اختبارات مؤتمتة: بناء معمارية مركزية للتحقق من صلاحية الجلسات، مع تفعيل Play Integrity و App Attest عبر Firebase App Check وتوثيق PIN/KYC/2FA وربط شهادات SSL و19 حزمة اختبارات برمجية."
       ]
     }
   },
@@ -727,34 +727,33 @@ const projectCaseStudies = {
     pos: true,
     stack: [
       "Flutter Multi-Flavor (store/pos)",
-      "Riverpod 3",
+      "Riverpod 3 (23 Modules)",
       "Sunmi POS (V2 / P2 / P3)",
       "dart:ui Canvas Thermal Engine",
-      "5 Payment Rails",
-      "Socket.IO Realtime",
-      "Pushy MQTT (GMS-Free)",
-      "SSL Pinning"
+      "Profit Transfers & LYPAY Top-Ups",
+      "Socket.IO & Pushy MQTT (GMS-Free)",
+      "SSL Pinning & 7 Test Suites"
     ],
     en: {
       title: "Sanad Merchant — B2B Reseller & Sunmi POS Platform",
       org: "Becom بِكُمْ Company · Tripoli, Libya",
-      role: "Flutter & POS Hardware Integration Engineer",
-      overview: "Engineered a dual-flavor (`store` for smartphones and `pos` for dedicated Android POS terminals) B2B distribution and point-of-sale platform powering merchants, sub-resellers, and cashiers.",
+      role: "Primary Architect — Flutter & POS Hardware Engineer",
+      overview: "Architected and owned a 23-module, dual-flavor (`store` for smartphones and `pos` for dedicated Android POS terminals) B2B distribution and point-of-sale platform powering merchants, sub-resellers, and cashiers.",
       highlights: [
         "Custom RTL Bitmap Thermal Printing Engine: Built a `dart:ui` Canvas rasterizer rendering crisp Arabic RTL receipts, vouchers, and QR codes directly onto Sunmi V2/P2/P3 thermal printers (plus legacy Java POS bridge support).",
-        "B2B Multi-Wallet & Sub-Reseller Hierarchy: Implemented prepaid, credit/debt, and profit-commission ledgers, sub-reseller provisioning, GECOL electricity voucher sales, and 5 payment rails (Moamalat, T-Lync, Sadad, Adfali, LYPAY).",
-        "GMS-Free POS Reliability: Integrated Pushy MQTT push delivery for Google-Play-less POS hardware, real-time Socket.IO agent QR pairing, and strict X.509 SSL certificate pinning."
+        "B2B Multi-Ledger, Profit Transfers & 5 Top-Up Rails: Implemented prepaid, credit/debt, and profit-commission ledgers, profit conversion and profit-balance transfer workflows, sub-reseller hierarchies, GECOL utility sales, and 5 top-up rails (Moamalat, T-Lync, Sadad, Adfali, and LYPAY bank-transfer requests).",
+        "GMS-Free POS Reliability & Automated Tests: Integrated Pushy MQTT push delivery for Google-Play-less POS hardware, real-time Socket.IO dynamic-QR pairing, strict SHA-256 SSL certificate pinning, and 7 automated unit test suites."
       ]
     },
     ar: {
       title: "سند التاجر — منصة الموزعين وأجهزة نقاط البيع Sunmi POS",
       org: "شركة بِكُمْ (Becom) · طرابلس، ليبيا",
-      role: "مهندس Flutter وتكامل أجهزة نقاط البيع (POS)",
-      overview: "بناء منصة أعمال وتوزيع B2B تعمل ببيئتي تشغيل (`store` للهواتف الذكية و `pos` لأجهزة نقاط البيع) لتمكين التجار والموزعين الفرعيين من البيع الفوري وإدارة الحسابات.",
+      role: "المعماري الرئيسي — مهندس Flutter وتكامل أجهزة POS",
+      overview: "تصميم وتطوير منصة أعمال وتوزيع B2B من 23 وحدة برمجية تعمل ببيئتي تشغيل (`store` للهواتف الذكية و `pos` لأجهزة نقاط البيع) لتمكين التجار والموزعين الفرعيين من البيع الفوري وإدارة الحسابات.",
       highlights: [
         "محرك طباعة حرارية مخصص للعربية: هندسة محرك رسم نقطي عبر `dart:ui` Canvas لتوليد إيصالات عربية واضحة مع رموز QR وطباعتها مباشرة على أجهزة Sunmi V2/P2/P3 (مع دعم جسر Java للأجهزة القديمة).",
-        "إدارة الموزعين والمحافظ المتعددة: تطوير محافظ الرصيد المسبق والمديونية والأرباح، إدارة الموزعين الفرعيين، مبيعات الكهرباء (GECOL)، والربط مع 5 قنوات دفع (معاملات، T-Lync، سداد، ادفعلي، LYPAY).",
-        "تشغيل موثوق بدون خدمات جوجل (GMS-Free): دمج إشعارات Pushy MQTT للعمل بكفاءة على أجهزة POS الخالية من خدمات جوجل، مع مزامنة فورية عبر Socket.IO وربط صارم لشهادات SSL."
+        "المحافظ المتعددة وتحويل ونقل الأرباح و5 قنوات شحن: تطوير دفاتر الرصيد المسبق والمديونية والأرباح، مسارات تحويل ونقل رصيد الأرباح، إدارة الموزعين الفرعيين، مبيعات الكهرباء (GECOL)، وطلبات التحويل المصرفي عبر LYPAY ضمن 5 قنوات شحن.",
+        "تشغيل موثوق بدون خدمات جوجل واختبارات مؤتمتة: دمج إشعارات Pushy MQTT للعمل بكفاءة على أجهزة POS الخالية من خدمات جوجل، مع مزامنة فورية عبر Socket.IO وربط صارم لشهادات SSL و7 حزم اختبارات برمجية."
       ]
     }
   },
@@ -765,32 +764,32 @@ const projectCaseStudies = {
     pos: false,
     stack: [
       "Flutter",
-      "Riverpod 3",
+      "Riverpod 3 & GoRouter",
       "fpdart Functional Error Handling",
       "mobile_scanner",
-      "State Machine Architecture",
-      "Clean Architecture"
+      "Two-Step QR State Machine",
+      "Multi-Env FlavorConfig SSL Pinning"
     ],
     en: {
       title: "Sanad Agent — Event Gate & Ticket Verification System",
       org: "Becom بِكُمْ Company · Tripoli, Libya",
-      role: "Flutter Mobile Engineer",
+      role: "Sole Flutter Architect & Engineer",
       overview: "Built a high-speed venue gate operations application restricted to authorized COMPANY-role staff for scanning, inspecting, and admitting event attendees under high-throughput crowd conditions.",
       highlights: [
         "Two-Step Validate-Then-Admit State Machine: Eliminated accidental ticket burns by separating non-destructive QR inspection (holder profile, seat tier, prior-scan status) from explicit gate admission confirmation.",
-        "Resilient Camera & Venue UX: Engineered `WidgetsBindingObserver` camera lifecycle guards, duplicate-scan debouncing, instant manual ticket-code fallback for damaged screens, and iOS app-switcher privacy blur.",
-        "Functional Error Handling: Modeled all network, role-authorization, and scanner edge cases explicitly using `fpdart` (`Either`) for predictable gate operations."
+        "Resilient Camera & Venue UX: Engineered `WidgetsBindingObserver` camera lifecycle guards, duplicate-scan debouncing, instant manual ticket-code fallback for damaged screens, and force-update version enforcement.",
+        "Multi-Environment Security & Functional Error Handling: Configured environment-scoped `FlavorConfig` SSL certificate pinning, iOS app-switcher privacy blur & runtime debugger checks, and explicit `fpdart` (`Either`) failure modeling."
       ]
     },
     ar: {
       title: "سند العميل (Sanad Agent) — نظام بوابات الفعاليات والتحقق من التذاكر",
       org: "شركة بِكُمْ (Becom) · طرابلس، ليبيا",
-      role: "مهندس تطبيقات Flutter",
+      role: "المهندس والمعماري الوحيد للتطبيق (Flutter)",
       overview: "تطوير تطبيق تشغيلي مخصص لفرق تنظيم الفعاليات وحسابات الشركات (`COMPANY`) لفحص التذاكر والتحكم في دخول الحضور بسرعة وموثوقية عالية عند البوابات.",
       highlights: [
         "آلة حالة من خطوتين لمنع إحراق التذاكر: فصل خطوة الفحص الاستعلامي لرمز QR (عرض بيانات الحامل والفئة وحالة الاستخدام) عن خطوة تأكيد الدخول الفعلي لمنع استهلاك التذاكر بالخطأ.",
-        "إدارة ذكية للكاميرا وظروف الميدان: بناء حراس دورة حياة الكاميرا لمنع التجمد واستنزاف البطارية، منع المسح المزدوج، توفير إدخال يدوي فوري لرمز التذكرة، وتمويه شاشة التطبيق في الخلفية على iOS.",
-        "معالجة وظيفية صارمة للأخطاء: استخدام `fpdart` لمعالجة كافة حالات الشبكة والصلاحيات والمسح بشكل صريح وموثوق."
+        "إدارة ذكية للكاميرا وظروف الميدان: بناء حراس دورة حياة الكاميرا لمنع التجمد واستنزاف البطارية، منع المسح المزدوج، توفير إدخال يدوي فوري لرمز التذكرة، وآلية التحديث الإلزامي للإصدارات.",
+        "تأمين متعدد البيئات ومعالجة وظيفية للأخطاء: تفعيل ربط شهادات SSL لكل بيئة عبر `FlavorConfig`، مع تمويه شاشة التطبيق وفحص سلامة التشغيل على iOS ومعالجة كافة الأخطاء وظيفيًا بـ `fpdart`."
       ]
     }
   },

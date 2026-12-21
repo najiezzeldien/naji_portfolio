@@ -41,7 +41,7 @@ skills = [
     (
         "Core Mobile & Architecture",
         "Flutter (iOS, Android, Web/Wasm), Dart, Clean Architecture, SOLID Principles, MVVM, Design Patterns, "
-        "Multi-Flavor Builds, RTL/LTR & Umm Al-Qura Localization, Unit & FakeAsync Testing",
+        "Multi-Flavor Builds, RTL/LTR & Umm Al-Qura Localization, Unit, Widget & FakeAsync Testing",
     ),
     (
         "State Management, Data & Routing",
@@ -50,8 +50,8 @@ skills = [
     ),
     (
         "FinTech, POS Hardware & Real-Time",
-        "Payment Gateways (Moamalat, Sadad, Tadawul, T-Lync, Adfali, Yusor, Libyana Pay), Sunmi POS Thermal "
-        "Printing (dart:ui Canvas), SignalR, Socket.IO, WebSockets, Agora Live SDK, Pushy MQTT, Firebase "
+        "Payment Gateways (Moamalat, Sadad, Tadawul, T-Lync, Adfali, Yusser/Yusor, Libyana Pay, LYPAY), Sunmi POS "
+        "Thermal Printing (dart:ui Canvas), SignalR, Socket.IO, WebSockets, Agora Live SDK, Pushy MQTT, Firebase "
         "(Firestore, Functions, Secret Manager, Hosting, FCM)",
     ),
     (
@@ -215,9 +215,9 @@ jobs = [
         "location": "Tripoli, Libya",
         "date": "March 2025 – Present (On-Site: Mar – Sep 2025 | Part-Time Remote: Sep 2025 – Present)",
         "summary": (
-            "Developing and maintaining production Android, iOS, and Sunmi POS FinTech applications while "
-            "standardizing modular Clean Architecture, multi-gateway payments, SSL pinning, Firebase App Check, "
-            "and FFI-based client secret protection."
+            "Developing and maintaining production Android, iOS, and Sunmi POS FinTech and InsurTech applications "
+            "while standardizing modular Clean Architecture, multi-gateway payment flows, 26 automated test suites, "
+            "SSL pinning, Firebase App Check, and FFI-based client secret protection."
         ),
         "sections": [
             {
@@ -231,12 +231,12 @@ jobs = [
                         ],
                         "bullets": [
                             (
-                                "Multi-Line Policies, ML Kit Passport OCR & 6 Payment Rails",
-                                "Engineered Vehicle, Orange Card, Marine, and Travel policy flows plus Claims "
-                                "and PDF viewing (Bloc/Cubit, Clean Architecture), featuring an on-device ML "
-                                "Kit MRZ/VIZ passport OCR scanner, 6 payment rails (Sadad, Adfali, Tadawul, "
-                                "Yusor Pay, Libyana Pay, Wallet), device integrity checks, FFI secret "
-                                "protection, and iOS privacy blur.",
+                                "Claims & Wallet Ownership, ML Kit Passport OCR & 6 Payment Rails",
+                                "Engineered Claims and Wallet modules end-to-end, built an on-device ML Kit "
+                                "MRZ/VIZ passport OCR scanner, unified multi-gateway payment status flows "
+                                "across 6 rails (Sadad, Adfali, Tadawul, Yusor Pay, Libyana Pay, Wallet), "
+                                "and contributed to Vehicle/Marine/Travel policy workflows, PDF viewing, "
+                                "FFI secret protection, and iOS privacy blur (Bloc/Cubit, Clean Architecture).",
                             ),
                         ],
                     },
@@ -248,12 +248,13 @@ jobs = [
                         ],
                         "bullets": [
                             (
-                                "27-Module Super-App & Idempotent 5-Gateway Checkout",
-                                "Led feature-first Riverpod 3 (Freezed, fpdart) delivery across 27 modules "
-                                "(vouchers, eSIMs, QR ticketing, embedded insurance, GECOL electricity meters, "
-                                "KYC, 2FA, 3-decimal LYD wallets), integrating 5 gateways (Moamalat, Sadad, "
-                                "T-Lync, Adfali, Libyana Pay) with a unit-tested two-phase payment "
-                                "coordinator preventing double charges, PIN auth, and Play Integrity / App Attest.",
+                                "26-Module Super-App, Auth-Session Architecture & 6-Gateway Checkout",
+                                "Led feature-first Riverpod 3 (Freezed, fpdart) delivery across 26 modules "
+                                "(vouchers, eSIMs, QR ticketing, embedded insurance, GECOL meters, sales "
+                                "returns, KYC/2FA, downward-truncated 3-decimal LYD wallets), architecting "
+                                "auth-session validation, a two-phase 6-gateway checkout (Moamalat, Sadad, "
+                                "T-Lync, Adfali, Libyana Pay, Yusser Pay), App Attest / Play Integrity, and "
+                                "19 automated test suites.",
                             ),
                         ],
                     },
@@ -266,11 +267,12 @@ jobs = [
                         "extra_tag": "Sunmi POS Store",
                         "bullets": [
                             (
-                                "Multi-Flavor B2B POS, Sunmi Thermal Engine & GMS-Free Push",
-                                "Rebuilt in Flutter/Riverpod 3 (store/pos flavors) with sub-reseller ledgers, "
-                                "5 top-up rails, a dart:ui Canvas RTL bitmap thermal receipt engine for Sunmi "
-                                "V2/P2/P3 terminals (plus legacy Java bridge), live Socket.IO dynamic-QR sync, "
-                                "GMS-free Pushy MQTT alerts, and SHA-256 SSL pinning.",
+                                "23-Module B2B POS, Profit Transfers, Sunmi Thermal Engine & GMS-Free Push",
+                                "Architected a 23-module Flutter/Riverpod 3 B2B app (store/pos flavors) with "
+                                "sub-reseller hierarchies, prepaid/debt/profit ledgers, profit conversion & "
+                                "balance transfers, LYPAY bank-transfer & 5-rail top-ups, a dart:ui Canvas "
+                                "RTL thermal receipt engine for Sunmi V2/P2/P3 POS, Socket.IO QR sync, "
+                                "GMS-free Pushy MQTT, SSL pinning, and 7 automated test suites.",
                             ),
                         ],
                     },
@@ -282,10 +284,11 @@ jobs = [
                         ],
                         "bullets": [
                             (
-                                "Two-Step QR Gate Check-In State Machine",
+                                "Two-Step QR Gate Check-In State Machine & Multi-Env SSL Pinning",
                                 "Built a COMPANY-role check-in app (Riverpod 3, fpdart, mobile_scanner) with "
                                 "validate-then-admit state transitions preventing accidental ticket burns, "
-                                "camera lifecycle guards, manual code fallback, and iOS privacy blur.",
+                                "camera lifecycle guards, manual code fallback, multi-environment FlavorConfig "
+                                "SSL pinning, and iOS privacy/debugger guards.",
                             ),
                         ],
                     },
