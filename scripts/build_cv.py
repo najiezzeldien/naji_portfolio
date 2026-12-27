@@ -58,7 +58,7 @@ skills = [
         "Mobile Security & AI Integrations",
         "Client-Side AES-256-GCM E2EE, SSL Certificate Pinning, Biometrics (Keychain / "
         "EncryptedSharedPreferences), Firebase App Check (Play Integrity / App Attest), Google Gemini API, "
-        "Retell AI Voice Agents, Google ML Kit OCR, Form.io",
+        "Retell AI Voice Agents, Google ML Kit OCR, Form.io (formio_kit)",
     ),
     (
         "Supporting Interop & Backend (AI-Augmented)",
@@ -100,9 +100,10 @@ jobs = [
                                 "integrations (Retell AI & LeaseRadar).",
                             ),
                             (
-                                "Form.io Engine & AI-Assisted Background Geofencing Bridge",
-                                "Built an embedded Form.io JS WebView engine (dynamic auto-height, offline "
-                                "Arabic font injection, WebView-to-PDF printing) and integrated an AI-assisted "
+                                "Native Form.io Engine (formio_kit) & AI-Assisted Background Geofencing Bridge",
+                                "Replaced the legacy JS WebView with a native Flutter formio_kit engine powering "
+                                "210+ production templates (JSONLogic, FormioDecimal, schema localization, "
+                                "unified attachment/PDF viewer, integration tests) and integrated an AI-assisted "
                                 "Android/iOS background attendance geofencing bridge (Kotlin/Swift platform "
                                 "channels with cellular-jump filtering, push-wake, and encrypted token storage).",
                             ),

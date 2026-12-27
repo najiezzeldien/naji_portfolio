@@ -102,7 +102,7 @@ const translations = {
     "proj.oanywhere.badge": "MIC · Enterprise Workflow",
     "proj.oanywhere.title": "O-Anywhere",
     "proj.oanywhere.platforms": "iOS · Android",
-    "proj.oanywhere.summary": "Ground-up Flutter UI/UX & Clean Architecture rebuild of MIC's multi-tenant enterprise workflow client featuring embedded Form.io rendering, an AI-assisted Android/iOS background geofencing attendance bridge, biometric auth, and enterprise OData integrations.",
+    "proj.oanywhere.summary": "Ground-up Flutter UI/UX & Clean Architecture rebuild of MIC's multi-tenant enterprise workflow client featuring a native Flutter Form.io engine (formio_kit, 210+ templates), an AI-assisted Android/iOS background geofencing attendance bridge, biometric auth, and enterprise OData integrations.",
 
     "proj.appkey.badge": "MIC · Security & Smart Autofill",
     "proj.appkey.title": "AppKey",
@@ -348,7 +348,7 @@ const translations = {
     "proj.oanywhere.badge": "MIC · أنظمة العمل المؤسسية",
     "proj.oanywhere.title": "O-Anywhere",
     "proj.oanywhere.platforms": "iOS · Android",
-    "proj.oanywhere.summary": "إعادة تصميم وبناء شامل لتطبيق إدارة سير العمل المؤسسي بـ Flutter (Riverpod 3, Clean Architecture) مع محرك Form.io، جسر حضور جغرافي في الخلفية بمساندة الذكاء الاصطناعي (Kotlin/Swift)، المصادقة البيومترية، وتكامل OData المؤسسي.",
+    "proj.oanywhere.summary": "إعادة تصميم وبناء شامل لتطبيق إدارة سير العمل المؤسسي بـ Flutter (Riverpod 3, Clean Architecture) مع محرك Form.io أصلي في Flutter (formio_kit لأكثر من 210 قوالب)، وجسر حضور جغرافي في الخلفية بمساندة الذكاء الاصطناعي (Kotlin/Swift)، والمصادقة البيومترية، وتكامل OData المؤسسي.",
 
     "proj.appkey.badge": "MIC · الأمن السيبراني والتعبئة الذكية",
     "proj.appkey.title": "مفتاح التطبيقات (AppKey)",
@@ -506,7 +506,7 @@ const projectCaseStudies = {
       "Flutter",
       "Riverpod 3",
       "Clean Architecture",
-      "Form.io WebView Bridge",
+      "Native Form.io Engine (formio_kit)",
       "Dio & OData REST APIs",
       "Biometric Auth",
       "Geofencing Platform Bridge (AI-Assisted)",
@@ -518,9 +518,9 @@ const projectCaseStudies = {
       role: "Lead Flutter Architecture & Ground-Up UI/UX Rebuild",
       overview: "Redesigned and re-architected MIC's flagship internal operations and multi-tenant workflow mobile client from the ground up using Flutter (Riverpod 3, GoRouter, Freezed, Feature-First Clean Architecture), integrating seamlessly with MIC's enterprise OData backend.",
       highlights: [
-        "Embedded Dynamic Form.io Engine: Built a bidirectional JavaScript-to-Flutter WebView bridge with dynamic auto-height sizing, keyboard scroll coordination, and offline Arabic font injection to render complex enterprise forms and multi-attachment uploads.",
+        "Native Flutter Form.io Engine (210+ Production Templates): Replaced the legacy JS WebView with a native Flutter formio_kit rendering engine featuring O(1) field reactivity, JSONLogic rules, FormioDecimal financial calculations, cached schema EN/AR localization, a unified attachment/PDF viewer, and comprehensive integration tests.",
         "AI-Assisted Background Geofencing Bridge: Integrated an Android/iOS background attendance monitoring bridge (Kotlin/Swift platform channels) featuring geofence zone classification, coarse cellular-jump filtering, push-wake triggers, and encrypted local token persistence.",
-        "Enterprise Approvals, Biometrics & Supporting Backend Bridges: Engineered multi-tier HR, finance, and operational approval pipelines with custom Dio tenant/OData interceptors, FaceID/Fingerprint login, cross-platform WebView-to-PDF printing, and supporting ASP.NET C# integrations for Retell AI and LeaseRadar."
+        "Enterprise Approvals, Biometrics & Supporting Backend Bridges: Engineered multi-tier HR, finance, and operational approval pipelines with custom Dio tenant/OData interceptors, FaceID/Fingerprint login, PDF request printing/export, and supporting ASP.NET C# integrations for Retell AI and LeaseRadar."
       ]
     },
     ar: {
@@ -529,9 +529,9 @@ const projectCaseStudies = {
       role: "قيادة معمارية Flutter وإعادة تصميم وبناء التطبيق من الصفر",
       overview: "قمت بإعادة تصميم وبناء تطبيق العمليات المؤسسية متعدد المستأجرين الخاص بشركة MIC بالكامل من الصفر باستخدام Flutter (Riverpod 3, GoRouter, Freezed, Clean Architecture) وربطه بالواجهة الخلفية المؤسسية عبر OData.",
       highlights: [
-        "محرك نماذج Form.io الديناميكي: بناء جسر ثنائي الاتجاه بين WebView و Flutter مع ضبط الارتفاع التلقائي وتنسيق التمرير وحقن الخطوط العربية دون اتصال لعرض النماذج الإدارية المعقدة ورفع المرفقات.",
+        "محرك Form.io أصلي في Flutter (أكثر من 210 قوالب إنتاجية): استبدال محرك WebView القديم بالكامل بمحرك formio_kit أصلي يدعم تفاعل الحقول بتعقيد O(1)، وقواعد JSONLogic، وحسابات FormioDecimal المالية الدقيقة، وترجمة مخططات النماذج مع التخزين المؤقت، وعارض مرفقات/PDF موحّد، واختبارات تكامل شاملة.",
         "جسر الحضور الجغرافي في الخلفية (AI-Assisted): دمج جسر تتبع حضور جغرافي على Android و iOS عبر قنوات المنصات (Kotlin/Swift) مع تصنيف النطاقات الجغرافية وتصفية قفزات الأبراج الخلوية وإيقاظ الخلفية عبر Push وتشفير التوكن محلياً.",
-        "الاعتمادات والمصادقة البيومترية والربط الخلفي: هندسة مسارات اعتماد الموارد البشرية والمالية والعمليات عبر معترضات Dio/OData، تسجيل الدخول بالبصمة/FaceID، طباعة PDF من WebView، ومساهمات ربط في باك إند ASP.NET C# لكل من Retell AI و LeaseRadar."
+        "الاعتمادات والمصادقة البيومترية والربط الخلفي: هندسة مسارات اعتماد الموارد البشرية والمالية والعمليات عبر معترضات Dio/OData، تسجيل الدخول بالبصمة/FaceID، طباعة وتصدير الطلبات بصيغة PDF، ومساهمات ربط في باك إند ASP.NET C# لكل من Retell AI و LeaseRadar."
       ]
     }
   },

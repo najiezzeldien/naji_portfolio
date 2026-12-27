@@ -16,7 +16,7 @@ Senior Mobile Applications Engineer based in **Riyadh, Saudi Arabia** (`Manageme
 
 ## 10 Published Production Applications
 
-1. **O-Anywhere** *(MIC · Enterprise Workflow & Background Geofencing Bridge)* — [App Store](https://apps.apple.com/sa/app/o-anywhere/id1599979909?l=ar) · [Google Play](https://play.google.com/store/apps/details?id=com.mic.anyware)
+1. **O-Anywhere** *(MIC · Enterprise Workflow, Native FormioKit Engine & Background Geofencing Bridge)* — [App Store](https://apps.apple.com/sa/app/o-anywhere/id1599979909?l=ar) · [Google Play](https://play.google.com/store/apps/details?id=com.mic.anyware)
 2. **AppKey / مفتاح التطبيقات** *(MIC · Zero-Knowledge Identity Vault & Smart Autofill)* — [App Store](https://apps.apple.com/us/app/appkey/id6827119695) · [Google Play](https://play.google.com/store/apps/details?id=com.mic.appkey)
 3. **Home Secretary / السكرتير المنزلي** *(MIC · AI Voice-Agent & Smart Scheduling)* — [App Store](https://apps.apple.com/us/app/%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D8%AA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A/id6807824158) · [Google Play](https://play.google.com/store/apps/details?id=com.mic.home_secretary)
 4. **Munasiq / منسّق** *(MIC · Shared Calendar — iOS, Android & Flutter Web Wasm)* — [App Store](https://apps.apple.com/us/app/%D9%85%D9%86%D8%B3%D9%82/id6758393913?l=ar) · [Google Play](https://play.google.com/store/apps/details?id=com.mic.sharedCalendar)
