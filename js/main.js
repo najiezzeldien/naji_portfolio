@@ -675,7 +675,7 @@
     let clearTimer = null;
 
     copyBtn.addEventListener("click", async () => {
-      const email = copyBtn.dataset.email || "aboalnaja10@gmail.com";
+      const email = copyBtn.dataset.email || "najiezzeldien16@gmail.com";
       try {
         await navigator.clipboard.writeText(email);
         const dict = translations[currentLang] || translations.en;

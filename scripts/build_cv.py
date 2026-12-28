@@ -15,7 +15,7 @@ name = "Naji Ezzeldien"
 title = "Senior Mobile Applications Engineer (Flutter)"
 
 contact_location = "Riyadh, Saudi Arabia"
-contact_email = "aboalnaja10@gmail.com"
+contact_email = "najiezzeldien16@gmail.com"
 contact_phone = "+966500122768"
 contact_linkedin = "https://www.linkedin.com/in/najiezzeldien"
 contact_linkedin_label = "linkedin.com/in/najiezzeldien"
