@@ -867,6 +867,19 @@
     border-inline-start: 4px solid var(--brand-solid);
   }
 
+  .metric-card-link {
+    transition: border-color 160ms ease, box-shadow 160ms ease, translate 160ms ease;
+
+    &:hover {
+      border-color: var(--brand-border);
+      box-shadow: var(--shadow-hover);
+
+      @media (prefers-reduced-motion: no-preference) {
+        translate: 0 -2px;
+      }
+    }
+  }
+
   .metric-value {
     font-size: clamp(1.85rem, 1.4rem + 1.5vw, 2.5rem);
     font-weight: 800;
@@ -1061,6 +1074,36 @@
     align-items: center;
     justify-content: space-between;
     gap: 0.85rem 1.25rem;
+  }
+
+  .project-spotlight {
+    margin-block-end: 2.25rem;
+  }
+
+  .project-card-spotlight {
+    border-inline-start: 4px solid var(--brand-solid);
+    background-image: radial-gradient(36rem 18rem at 92% 0%, var(--brand-tint), transparent 72%);
+  }
+
+  .project-badges-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .project-score-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding-inline: 0.65rem;
+    padding-block: 0.2rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--status-ok-bg);
+    border: 1px solid rgb(16 185 129 / 0.34);
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--status-ok-text);
   }
 
   .filter-group {

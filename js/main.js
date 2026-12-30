@@ -131,6 +131,56 @@
     return svg;
   }
 
+  function createPackageSvgIcon() {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("stroke", "currentColor");
+    svg.setAttribute("stroke-width", "2");
+    svg.setAttribute("stroke-linecap", "round");
+    svg.setAttribute("stroke-linejoin", "round");
+    svg.setAttribute("aria-hidden", "true");
+    svg.classList.add("icon-svg");
+
+    const box = document.createElementNS(ns, "path");
+    box.setAttribute("d", "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z");
+
+    const topEdges = document.createElementNS(ns, "polyline");
+    topEdges.setAttribute("points", "3.27 6.96 12 12.01 20.73 6.96");
+
+    const spine = document.createElementNS(ns, "line");
+    spine.setAttribute("x1", "12");
+    spine.setAttribute("y1", "22.08");
+    spine.setAttribute("x2", "12");
+    spine.setAttribute("y2", "12");
+
+    svg.append(box, topEdges, spine);
+    return svg;
+  }
+
+  function createGithubSvgIcon() {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("stroke", "currentColor");
+    svg.setAttribute("stroke-width", "2");
+    svg.setAttribute("stroke-linecap", "round");
+    svg.setAttribute("stroke-linejoin", "round");
+    svg.setAttribute("aria-hidden", "true");
+    svg.classList.add("icon-svg");
+
+    const ghPath = document.createElementNS(ns, "path");
+    ghPath.setAttribute(
+      "d",
+      "M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+    );
+
+    svg.appendChild(ghPath);
+    return svg;
+  }
+
   /* ── 1. Bilingual i18n Engine ─────────────────────────────── */
   function updateProjectsCountText() {
     const countEl = document.getElementById("projectsCount");
@@ -574,6 +624,17 @@
         a.append(createSvgIcon(PLAY_PATH), span);
         nodes.push(a);
       }
+      if (data.pubdev) {
+        const a = document.createElement("a");
+        a.href = data.pubdev;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.className = "store-btn";
+        const span = document.createElement("span");
+        span.textContent = dict["store.pubdev"] || "pub.dev (160/160)";
+        a.append(createPackageSvgIcon(), span);
+        nodes.push(a);
+      }
       if (data.web) {
         const a = document.createElement("a");
         a.href = data.web;
@@ -581,8 +642,19 @@
         a.rel = "noopener noreferrer";
         a.className = "store-btn";
         const span = document.createElement("span");
-        span.textContent = dict["store.web"] || "Live Web";
+        span.textContent = dict[data.webLabelKey || "store.web"] || "Live Web";
         a.append(createWebSvgIcon(), span);
+        nodes.push(a);
+      }
+      if (data.github) {
+        const a = document.createElement("a");
+        a.href = data.github;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.className = "store-btn";
+        const span = document.createElement("span");
+        span.textContent = dict["store.github"] || "GitHub Source";
+        a.append(createGithubSvgIcon(), span);
         nodes.push(a);
       }
       if (data.pos) {

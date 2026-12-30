@@ -41,6 +41,9 @@ const translations = {
     "hero.stat.years.num": "5+",
     "hero.stat.years.label": "Years of Production Experience",
     "hero.stat.stores": "Google Play · Apple App Store · Sunmi POS",
+    "hero.stat.oss.num": "160/160",
+    "hero.stat.oss.label": "Open-Source SDK Score on pub.dev",
+    "hero.stat.oss.meta": "formio_kit · 100% Pure Dart · 6 Platforms & WebAssembly",
 
     // About
     "about.eyebrow": "Engineering Profile",
@@ -97,6 +100,13 @@ const translations = {
     "proj.modalHighlights": "Key Engineering & Architecture Highlights",
     "proj.modalStack": "Technology Stack",
     "proj.modalStores": "Live Store Links",
+
+    // Open-Source SDK Spotlight (formio_kit)
+    "proj.formiokit.badge": "Open-Source Flutter SDK · Apache-2.0",
+    "proj.formiokit.score": "160 / 160 pub.dev Score",
+    "proj.formiokit.title": "formio_kit — Enterprise Form.io Dynamic Form, Wizard & JSONLogic SDK",
+    "proj.formiokit.platforms": "pub.dev (160/160) · Android · iOS · WebAssembly · macOS · Windows · Linux",
+    "proj.formiokit.summary": "Published, zero-native-dependency Form.io dynamic form renderer, multi-step wizard engine, pure-Dart JSONLogic & bounded AST JavaScript/moment evaluator, exact BigInt FormioDecimal (SAR ZATCA & 3-decimal LYD), and zero-latency submission viewer—scoring 160/160 on pub.dev with 100% Dartdoc, 80 automated tests, and battle-tested across 210+ live enterprise templates.",
 
     // Project Card Summaries (Complete, un-truncated executive summaries)
     "proj.oanywhere.badge": "MIC · Enterprise Workflow",
@@ -183,6 +193,9 @@ const translations = {
     "store.google": "Google Play",
     "store.pos": "Sunmi POS Store",
     "store.web": "Live Web",
+    "store.pubdev": "pub.dev (160/160)",
+    "store.github": "GitHub Source",
+    "store.wasmDemo": "Live Studio (WASM)",
     "status.liveProd": "Live in Production",
     "status.prelaunch": "Pre-Launch (Release-Ready)",
     "status.aiWorkflow": "AI-Augmented Workflow",
@@ -287,6 +300,9 @@ const translations = {
     "hero.stat.years.num": "+5",
     "hero.stat.years.label": "سنوات خبرة عملية",
     "hero.stat.stores": "Google Play · Apple App Store · Sunmi POS",
+    "hero.stat.oss.num": "160/160",
+    "hero.stat.oss.label": "العلامة الكاملة لحزمة مفتوحة المصدر على pub.dev",
+    "hero.stat.oss.meta": "formio_kit · مبنية بـ Pure Dart · تدعم 6 منصات و WebAssembly",
 
     // About
     "about.eyebrow": "الملف الهندسي",
@@ -343,6 +359,13 @@ const translations = {
     "proj.modalHighlights": "أبرز القرارات الهندسية والمعمارية",
     "proj.modalStack": "التقنيات المستخدمة",
     "proj.modalStores": "روابط المتاجر الرسمية",
+
+    // Open-Source SDK Spotlight (formio_kit)
+    "proj.formiokit.badge": "حزمة Flutter مفتوحة المصدر · Apache-2.0",
+    "proj.formiokit.score": "160 / 160 على pub.dev",
+    "proj.formiokit.title": "formio_kit — محرك وحزمة نماذج Form.io الديناميكية و JSONLogic لـ Flutter",
+    "proj.formiokit.platforms": "pub.dev (160/160) · Android · iOS · WebAssembly · macOS · Windows · Linux",
+    "proj.formiokit.summary": "حزمة مفتوحة المصدر منشورة على pub.dev بالعلامة الكاملة (160/160) لعرض نماذج Form.io الديناميكية والـ Wizard متعدد الخطوات بلغة Pure Dart بالكامل بدون WebView أو ثنائيات C/QuickJS، مع مقيم JSONLogic و AST JavaScript/moment، وحسابات مالية دقيقة عبر FormioDecimal (BigInt للريال السعودي والدينار الليبي)، وتوثيق 100% Dartdoc و80 اختباراً مؤتمتاً، ومختبرة فعلياً على أكثر من 210 قوالب مؤسسية حية.",
 
     // Project Card Summaries
     "proj.oanywhere.badge": "MIC · أنظمة العمل المؤسسية",
@@ -429,6 +452,9 @@ const translations = {
     "store.google": "Google Play",
     "store.pos": "متجر Sunmi POS",
     "store.web": "الرابط المباشر",
+    "store.pubdev": "pub.dev (160/160)",
+    "store.github": "مستودع GitHub",
+    "store.wasmDemo": "التجربة الحية (WASM)",
     "status.liveProd": "يعمل في الإنتاج",
     "status.prelaunch": "مكتمل — قيد النشر",
     "status.aiWorkflow": "سير عمل AI-Augmented",
@@ -498,6 +524,45 @@ const translations = {
 
 /* ── Detailed Project Case Studies (Zero Truncation) ────────── */
 const projectCaseStudies = {
+  formiokit: {
+    pubdev: "https://pub.dev/packages/formio_kit",
+    web: "https://najiezzeldien.github.io/formio_kit/",
+    webLabelKey: "store.wasmDemo",
+    github: "https://github.com/najiezzeldien/formio_kit",
+    pos: false,
+    stack: [
+      "Flutter & Pure Dart (All 6 Platforms)",
+      "WebAssembly (--wasm) & Android 15/16 16KB Safe",
+      "O(1) Granular ValueNotifier Engine",
+      "Pure-Dart JSONLogic & Bounded AST JS/moment",
+      "FormioDecimal (BigInt SAR ZATCA & LYD)",
+      "Universal Backend Contracts & HTTP 422 Mapping",
+      "160/160 pub.dev · 100% Dartdoc · 80 Tests"
+    ],
+    en: {
+      title: "formio_kit — Official Open-Source Form.io SDK for Flutter",
+      org: "Open-Source Package on pub.dev · Apache-2.0 License",
+      role: "Package Author & Principal Architect (AI-Augmented Engineering & Verification)",
+      overview: "Architected, tested, and published an enterprise-grade, design-system-agnostic Form.io dynamic form renderer, multi-step wizard, expression engine, and zero-latency submission viewer for Flutter—achieving a perfect 160/160 score on pub.dev and powering 210+ real production schemas.",
+      highlights: [
+        "100% Pure Dart Across All 6 Platforms & WebAssembly: Eliminated heavy WebViews and native QuickJS C binaries (preventing Android 15/16 16KB ELF page-size crashes and enabling full Flutter Web --wasm compilation) via a pure-Dart JSONLogic evaluator and AST-cached JavaScript/moment(...) interpreter.",
+        "O(1) Per-Node Reactivity & FinTech BigInt Precision: Engineered Map.identity() per-node isolation (handling duplicate Form.io keys cleanly without GlobalKey/FocusNode collisions), virtualized SliverList forms, lazyLoad cascading remote selects, and exact FormioDecimal arithmetic (2-decimal SAR ZATCA AwayFromZero, 3-decimal LYD truncation, and AR/EN Tafqeet).",
+        "Transport-Agnostic Universal Backend Fit & 160/160 Quality Gate: Supports FormioNetworkAdapter/FormioFileAdapter without forcing dio or http, FormioDecimalSerialization (exactString, numbersOnly, jsonNumber), HTTP 422 server field-error injection with auto-scroll, persistent modes, async double-submit locking, 100% Dartdoc (617/617 symbols), and 80 automated tests across VM, JS, and WASM."
+      ]
+    },
+    ar: {
+      title: "formio_kit — الحزمة الرسمية مفتوحة المصدر لنماذج Form.io في Flutter",
+      org: "حزمة مفتوحة المصدر على pub.dev · رخصة Apache-2.0",
+      role: "مؤلف ومصمم المعمارية الرئيسي (مع تسريع هندسي وتحقق مؤتمت بمساندة الذكاء الاصطناعي)",
+      overview: "تصميم وبناء ونشر حزمة Flutter مؤسسية مستقلة عن أنظمة التصميم لعرض نماذج Form.io الديناميكية، والـ Wizard متعدد الخطوات، ومقيم القواعد المنطقية، وعارض البيانات الفوري — محققة العلامة الكاملة 160/160 على pub.dev ومختبرة في الإنتاج الفعلي على أكثر من 210 قوالب مؤسسية.",
+      highlights: [
+        "مبنية بلغة Pure Dart بالكامل عبر المنصات الست و WebAssembly: الاستغناء الجذري عن WebView وعن مكتبات C/QuickJS الأصلية (مما ينهي مشاكل محاذاة صفحات الذاكرة 16KB في Android 15/16 ويدعم ترجمة Flutter Web --wasm بالكامل) عبر مقيم JSONLogic ومفسر AST لتعابير JavaScript ودوال moment(...).",
+        "تحديثات موضعية بتعقيد O(1) ودقة مالية بـ BigInt: عزل هوية كل عقدة عبر Map.identity() لمعالجة تكرار مفاتيح Form.io دون تصادم GlobalKey أو FocusNode، مع قوائم SliverList الافتراضية، والتحميل الكسول للقوائم المترابطة، وحسابات FormioDecimal العشرية الدقيقة (تقريب ZATCA للريال السعودي وقطع 3 خانات للدينار الليبي والتفقيط العربي/الإنجليزي).",
+        "توافق شامل مع كافة الخوادم وبوابة جودة 160/160: استقلالية تامة عن طبقة الشبكة مع أوضاع تسلسل الأرقام العشرية، وحقن أخطاء السيرفر (HTTP 422) مع التمرير التلقائي لأول حقل خاطئ، وقفل منع الإرسال المزدوج، وتوثيق 100% لجميع الرموز البرمجية (617/617) مع 80 اختباراً مؤتمتاً."
+      ]
+    }
+  },
+
   oanywhere: {
     apple: "https://apps.apple.com/sa/app/o-anywhere/id1599979909?l=ar",
     google: "https://play.google.com/store/apps/details?id=com.mic.anyware",
