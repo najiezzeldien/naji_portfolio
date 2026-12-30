@@ -23,6 +23,8 @@ contact_github = "https://github.com/najiezzeldien"
 contact_github_label = "github.com/najiezzeldien"
 contact_portfolio = "https://najiezzeldien.github.io/naji_portfolio/"
 contact_portfolio_label = "najiezzeldien.github.io/naji_portfolio"
+contact_pubdev = "https://pub.dev/packages/formio_kit"
+contact_pubdev_label = "pub.dev/packages/formio_kit"
 
 summary_title = "Professional Summary"
 summary_text = (
@@ -30,18 +32,19 @@ summary_text = (
     "shipping cross-platform iOS, Android, Web, and Sunmi POS applications in Flutter and Dart. Shipped 10 "
     "production applications across the Apple App Store, Google Play, and Sunmi POS Store surpassing 102,000+ "
     "cumulative downloads across FinTech, InsurTech, EdTech, and enterprise platforms—plus a release-ready "
-    "30-module real estate app (Proplink). Combines deep core Flutter/Dart mastery (Clean Architecture, "
-    "Riverpod 3, Bloc/Cubit, mobile security, payments, and POS hardware) with disciplined AI-augmented "
-    "engineering workflows to architect, test, and deploy supporting native OS bridges and full-stack "
-    "enterprise systems end-to-end."
+    "30-module real estate app (Proplink) and the open-source formio_kit Flutter SDK (160/160 pub.dev score). "
+    "Combines deep core Flutter/Dart mastery (Clean Architecture, Riverpod 3, Bloc/Cubit, mobile security, "
+    "payments, and POS hardware) with disciplined AI-augmented engineering workflows to architect, test, and "
+    "deploy supporting native OS bridges and full-stack enterprise systems end-to-end."
 )
 
 skills_title = "Technical Skills"
 skills = [
     (
         "Core Mobile & Architecture",
-        "Flutter (iOS, Android, Web/Wasm), Dart, Clean Architecture, SOLID Principles, MVVM, Design Patterns, "
-        "Multi-Flavor Builds, RTL/LTR & Umm Al-Qura Localization, Unit, Widget & FakeAsync Testing",
+        "Flutter (iOS, Android, Web/Wasm), Dart, Open-Source SDK Authoring (pub.dev 160/160), Clean Architecture, "
+        "SOLID Principles, MVVM, Design Patterns, Multi-Flavor Builds, RTL/LTR & Umm Al-Qura Localization, "
+        "Unit, Widget & FakeAsync Testing",
     ),
     (
         "State Management, Data & Routing",
@@ -82,8 +85,26 @@ jobs = [
         ),
         "sections": [
             {
-                "header": "Core Flutter & Mobile Applications (Hands-On Architecture & Delivery):",
+                "header": "Core Flutter, Open-Source SDK & Mobile Applications (Hands-On Architecture & Delivery):",
                 "projects": [
+                    {
+                        "name": "formio_kit (Official Open-Source Flutter Form.io SDK — Apache-2.0)",
+                        "links": [
+                            ("pub.dev 160/160", "https://pub.dev/packages/formio_kit"),
+                            ("Live Wasm Studio", "https://najiezzeldien.github.io/formio_kit/"),
+                            ("GitHub", "https://github.com/najiezzeldien/formio_kit"),
+                        ],
+                        "bullets": [
+                            (
+                                "Pure-Dart Dynamic Form, Wizard, JSONLogic & FinTech Engine",
+                                "Architected and published a zero-WebView/QuickJS Form.io SDK across all 6 "
+                                "Flutter platforms & WebAssembly (Android 15/16 16KB-safe) featuring O(1) "
+                                "per-node reactivity, pure-Dart JSONLogic & AST JS/moment(...) evaluation, "
+                                "BigInt FormioDecimal (SAR ZATCA & 3-decimal LYD), HTTP 422 field-error "
+                                "mapping, 100% Dartdoc (617/617), and 80 tests (powering 210+ MIC templates).",
+                            ),
+                        ],
+                    },
                     {
                         "name": "O-Anywhere App (Enterprise Workflow Platform)",
                         "links": [
@@ -418,7 +439,7 @@ def generate_html(output_file):
 <style>
     @page {
         size: A4;
-        margin: 12mm 15.5mm;
+        margin: 10.5mm 14.8mm;
     }
     *, *:before, *:after {
         box-sizing: border-box;
@@ -427,8 +448,8 @@ def generate_html(output_file):
         font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
         color: #1f2328;
         background: #ffffff;
-        line-height: 1.4;
-        font-size: 12.75px;
+        line-height: 1.36;
+        font-size: 12.3px;
         margin: 0;
         padding: 0;
         hyphens: none;
@@ -440,25 +461,25 @@ def generate_html(output_file):
     /* Header */
     .header {
         text-align: center;
-        margin-bottom: 13px;
+        margin-bottom: 10px;
     }
     .name {
-        font-size: 26px;
+        font-size: 25px;
         font-weight: 700;
         color: #1b436b;
-        margin: 0 0 3px 0;
+        margin: 0 0 2px 0;
         letter-spacing: -0.2px;
     }
     .title {
-        font-size: 14.5px;
+        font-size: 14px;
         font-weight: 700;
         color: #1f2328;
-        margin: 0 0 6px 0;
+        margin: 0 0 5px 0;
     }
     .contact-line {
-        font-size: 12px;
+        font-size: 11.7px;
         color: #24292f;
-        line-height: 1.52;
+        line-height: 1.46;
     }
     .contact-line a {
         color: #0969da;
@@ -467,13 +488,13 @@ def generate_html(output_file):
 
     /* Section Headings */
     .section-title {
-        font-size: 14.5px;
+        font-size: 14px;
         font-weight: 700;
         color: #1b436b;
         text-transform: uppercase;
         letter-spacing: 0.35px;
-        margin: 13px 0 5px 0;
-        padding-bottom: 3px;
+        margin: 10.5px 0 4px 0;
+        padding-bottom: 2.5px;
         border-bottom: 1.5px solid #cbd5e1;
         page-break-after: avoid;
         break-after: avoid;
@@ -481,22 +502,22 @@ def generate_html(output_file):
 
     /* Paragraphs & Lists */
     p {
-        margin: 4.5px 0;
+        margin: 3.5px 0;
     }
     ul {
-        margin: 3px 0 6px 0;
+        margin: 2.5px 0 5px 0;
         padding-left: 18px;
     }
     li {
-        margin-bottom: 3.5px;
-        line-height: 1.4;
+        margin-bottom: 2.8px;
+        line-height: 1.36;
         page-break-inside: avoid;
         break-inside: avoid;
     }
 
     /* Work Experience */
     .job-block {
-        margin-top: 11px;
+        margin-top: 9px;
     }
     .job-header {
         page-break-after: avoid;
@@ -582,7 +603,7 @@ def generate_html(output_file):
         <div class="title">{title}</div>
         <div class="contact-line">
             {contact_location} | Email: <a href="mailto:{contact_email}">{contact_email}</a> | Phone: {contact_phone}<br>
-            <a href="{contact_linkedin}">{contact_linkedin_label}</a> | <a href="{contact_github}">{contact_github_label}</a> | <a href="{contact_portfolio}">{contact_portfolio_label}</a>
+            <a href="{contact_linkedin}">{contact_linkedin_label}</a> | <a href="{contact_github}">{contact_github_label}</a> | <a href="{contact_pubdev}">{contact_pubdev_label}</a> | <a href="{contact_portfolio}">{contact_portfolio_label}</a>
         </div>
     </div>
     """)
@@ -713,10 +734,10 @@ def generate_docx(filename):
     for section in doc.sections:
         section.page_width = Inches(8.27)
         section.page_height = Inches(11.69)
-        section.top_margin = Inches(0.52)
-        section.bottom_margin = Inches(0.52)
-        section.left_margin = Inches(0.62)
-        section.right_margin = Inches(0.62)
+        section.top_margin = Inches(0.45)
+        section.bottom_margin = Inches(0.45)
+        section.left_margin = Inches(0.58)
+        section.right_margin = Inches(0.58)
 
     NAVY = RGBColor(27, 67, 107)    # #1B436B
     DARK = RGBColor(31, 35, 40)     # #1F2328
@@ -748,14 +769,14 @@ def generate_docx(filename):
 
     def add_bullet(lead="", body=""):
         p = doc.add_paragraph(style="List Bullet")
-        p.paragraph_format.left_indent = Inches(0.24)
+        p.paragraph_format.left_indent = Inches(0.22)
         p.paragraph_format.space_before = Pt(0)
-        p.paragraph_format.space_after = Pt(2.5)
-        p.paragraph_format.line_spacing = 1.14
+        p.paragraph_format.space_after = Pt(2.0)
+        p.paragraph_format.line_spacing = 1.11
         p.paragraph_format.keep_together = True
         if lead:
-            add_run(p, f"{lead}: ", size=9.8, bold=True, color=DARK)
-        add_run(p, body, size=9.8, bold=False, color=DARK)
+            add_run(p, f"{lead}: ", size=9.5, bold=True, color=DARK)
+        add_run(p, body, size=9.5, bold=False, color=DARK)
         return p
 
     # --- Header ---
@@ -783,6 +804,8 @@ def generate_docx(filename):
     add_xml_hyperlink(p_contact, contact_linkedin_label, contact_linkedin, font_size=9.5)
     add_run(p_contact, " | ", size=9.5, color=DARK)
     add_xml_hyperlink(p_contact, contact_github_label, contact_github, font_size=9.5)
+    add_run(p_contact, " | ", size=9.5, color=DARK)
+    add_xml_hyperlink(p_contact, contact_pubdev_label, contact_pubdev, font_size=9.5)
     add_run(p_contact, " | ", size=9.5, color=DARK)
     add_xml_hyperlink(p_contact, contact_portfolio_label, contact_portfolio, font_size=9.5)
 
